@@ -1,0 +1,8 @@
+[
+  {
+    "id": "testzone",
+    "name": "The Test Halls",
+    "levelRange": [1, 3],
+    "ambientMessages": ["A cold draft whistles through the halls."]
+  }
+]

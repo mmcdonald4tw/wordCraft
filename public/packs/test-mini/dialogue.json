@@ -1,0 +1,33 @@
+[
+  {
+    "id": "elder_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "Welcome, young one. The halls are restless tonight.",
+        "choices": [
+          { "text": "Who are you?", "next": "who" },
+          { "text": "Any advice?", "next": "advice" }
+        ]
+      },
+      "who": {
+        "text": "Just an old keeper of a quiet shrine.",
+        "choices": [{ "text": "I see.", "next": "hello" }]
+      },
+      "advice": {
+        "text": "Mind the rats, and lock the vault behind you.",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "guard_talk",
+    "start": "halt",
+    "nodes": {
+      "halt": {
+        "text": "Halt! ...Oh. You're no giant rat. Carry on.",
+        "choices": []
+      }
+    }
+  }
+]

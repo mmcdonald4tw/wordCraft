@@ -1,0 +1,52 @@
+[
+  {
+    "id": "q_talk",
+    "name": "Meet the Guard",
+    "giverNpcId": "elder",
+    "offerText": "The vault guard has been alone too long. Say hello for me.",
+    "descriptionActive": "Talk to the vault guard beyond the iron door.",
+    "turnInText": "He talks too much once he starts, doesn't he?",
+    "objectives": [{ "kind": "talk", "npcId": "guard", "label": "Talk to the vault guard" }],
+    "rewards": { "xp": 5 }
+  },
+  {
+    "id": "q_explore",
+    "name": "The Old Vault",
+    "giverNpcId": "elder",
+    "offerText": "Nobody has checked the vault in years. Take a look inside.",
+    "descriptionActive": "Find your way into the Old Vault.",
+    "turnInText": "Still standing, is it? Good.",
+    "objectives": [{ "kind": "explore", "roomId": "vault", "label": "Enter the Old Vault" }],
+    "rewards": { "xp": 5 }
+  },
+  {
+    "id": "q_deliver",
+    "name": "A Sealed Letter",
+    "giverNpcId": "elder",
+    "offerText": "Deliver this letter to the vault guard, would you?",
+    "descriptionActive": "Deliver the sealed letter to the vault guard.",
+    "turnInText": "Delivered? Splendid.",
+    "objectives": [{ "kind": "deliver", "itemId": "letter", "toNpcId": "guard", "label": "Deliver the sealed letter to the guard" }],
+    "rewards": { "xp": 10, "gold": 5 }
+  },
+  {
+    "id": "q_fetch",
+    "name": "Tails as Proof",
+    "giverNpcId": "elder",
+    "offerText": "Bring me two rat tails and I will know the arena is safer.",
+    "descriptionActive": "Collect 2 rat tails from the arena.",
+    "turnInText": "Ugh. Yes, those are rat tails all right.",
+    "objectives": [{ "kind": "fetch", "itemId": "rat_tail", "count": 2, "label": "Collect rat tails" }],
+    "rewards": { "xp": 10 }
+  },
+  {
+    "id": "q_kill",
+    "name": "Rat Problem",
+    "giverNpcId": "elder",
+    "offerText": "The rats grow bold. Thin them out.",
+    "descriptionActive": "Kill 2 giant rats in the arena.",
+    "turnInText": "The halls sound quieter already.",
+    "objectives": [{ "kind": "kill", "npcId": "rat", "count": 2, "label": "Kill giant rats" }],
+    "rewards": { "xp": 15, "gold": 10 }
+  }
+]

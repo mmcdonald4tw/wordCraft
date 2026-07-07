@@ -1,0 +1,72 @@
+[
+  {
+    "id": "brass_key",
+    "kind": "key",
+    "name": "brass key",
+    "description": "A small brass key, cold to the touch.",
+    "value": 0
+  },
+  {
+    "id": "rusty_sword",
+    "kind": "weapon",
+    "name": "rusty sword",
+    "aliases": ["sword"],
+    "description": "More rust than sword, but it has a point.",
+    "value": 10,
+    "attack": 2,
+    "hitFlavor": ["You swing the rusty sword at {target}"]
+  },
+  {
+    "id": "cloth_armor",
+    "kind": "armor",
+    "name": "cloth tunic",
+    "aliases": ["tunic", "armor"],
+    "description": "Threadbare but better than nothing.",
+    "value": 8,
+    "defense": 1
+  },
+  {
+    "id": "potion",
+    "kind": "consumable",
+    "name": "healing potion",
+    "aliases": ["potion"],
+    "description": "Red and fizzy.",
+    "value": 5,
+    "useVerb": "drink",
+    "effects": [{ "kind": "heal", "amount": 10 }]
+  },
+  {
+    "id": "bomb",
+    "kind": "consumable",
+    "name": "clay bomb",
+    "aliases": ["bomb"],
+    "description": "A fist-sized clay sphere with a short fuse.",
+    "value": 8,
+    "useVerb": "throw",
+    "effects": [{ "kind": "damage", "amount": 8 }]
+  },
+  {
+    "id": "treasure",
+    "kind": "junk",
+    "name": "gilded goblet",
+    "aliases": ["goblet"],
+    "description": "Worth a few coins to the right buyer.",
+    "value": 25
+  },
+  {
+    "id": "letter",
+    "kind": "quest",
+    "name": "sealed letter",
+    "aliases": ["letter"],
+    "description": "Addressed to the vault guard.",
+    "value": 0
+  },
+  {
+    "id": "rat_tail",
+    "kind": "junk",
+    "name": "rat tail",
+    "aliases": ["tail"],
+    "description": "Proof of a rat that is no more.",
+    "value": 2
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "rat",
+    "name": "a giant rat",
+    "aliases": ["rat"],
+    "description": "The size of a dog, with none of the charm.",
+    "level": 1,
+    "stats": { "maxHp": 10, "attack": 4, "defense": 0, "speed": 3, "maxResource": 5 },
+    "xpReward": 10,
+    "goldReward": [1, 3],
+    "lootTable": [{ "itemId": "rat_tail", "chance": 1 }],
+    "abilities": ["gnaw"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} snaps at {target}"],
+      "death": "The giant rat keels over with a squeak.",
+      "aggro": "A giant rat lunges at you, teeth bared!"
+    }
+  },
+  {
+    "id": "elder",
+    "name": "Elder Maro",
+    "aliases": ["elder", "maro"],
+    "description": "A stooped figure in grey robes with kind eyes.",
+    "level": 1,
+    "stats": { "maxHp": 20, "attack": 1, "defense": 1, "speed": 1, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "elder_talk",
+    "questsOffered": ["q_talk", "q_explore", "q_deliver", "q_fetch", "q_kill"],
+    "shop": {
+      "buys": true,
+      "sellMultiplier": 1,
+      "buyMultiplier": 0.5,
+      "stock": [
+        { "itemId": "potion" },
+        { "itemId": "bomb" },
+        { "itemId": "cloth_armor" },
+        { "itemId": "rusty_sword", "price": 12 }
+      ]
+    },
+    "services": [
+      { "kind": "heal", "price": 5, "label": "Rest by the candles (5 coins)", "flavor": "Warm light washes over you." }
+    ]
+  },
+  {
+    "id": "guard",
+    "name": "the vault guard",
+    "aliases": ["guard"],
+    "description": "A bored guard leaning on a halberd.",
+    "level": 2,
+    "stats": { "maxHp": 25, "attack": 6, "defense": 2, "speed": 4, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "guard_talk"
+  }
+]

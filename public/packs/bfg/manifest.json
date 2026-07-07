@@ -1,0 +1,46 @@
+{
+  "id": "bfg",
+  "name": "The BFG",
+  "version": "1.0.0",
+  "description": "A whoopsy-splunkers adventure in the world of Roald Dahl's The BFG. You is Sophie, snatched from the orphanage at the witching hour and whisked away to Giant Country.",
+  "startRoomId": "dormitory",
+  "respawnRoomId": "sleeping_nook",
+  "player": {
+    "name": "Sophie",
+    "baseStats": { "maxHp": 30, "attack": 5, "defense": 2, "speed": 6, "maxResource": 12 },
+    "startingItems": ["nightgown"],
+    "startingGold": 5,
+    "startingAbilities": ["sneak"]
+  },
+  "levelCurve": [
+    { "xpToNext": 30, "statGrowth": { "maxHp": 6, "attack": 1, "speed": 1, "maxResource": 2 } },
+    { "xpToNext": 55, "statGrowth": { "maxHp": 6, "attack": 2, "defense": 1, "maxResource": 2 } },
+    { "xpToNext": 90, "statGrowth": { "maxHp": 6, "attack": 1, "speed": 1, "maxResource": 2 } },
+    { "xpToNext": 130, "statGrowth": { "maxHp": 6, "attack": 2, "defense": 1, "maxResource": 2 }, "unlockAbilities": ["dream_blow"] },
+    { "xpToNext": 180, "statGrowth": { "maxHp": 6, "attack": 1, "defense": 1, "speed": 1, "maxResource": 2 } },
+    { "xpToNext": 240, "statGrowth": { "maxHp": 6, "attack": 2, "speed": 1, "maxResource": 2 }, "unlockAbilities": ["gobblefunk_gab"] },
+    { "xpToNext": 310, "statGrowth": { "maxHp": 6, "attack": 1, "defense": 1, "maxResource": 2 } },
+    { "xpToNext": 390, "statGrowth": { "maxHp": 7, "attack": 2, "defense": 1, "speed": 1, "maxResource": 2 }, "unlockAbilities": ["swollop_strike"] },
+    { "xpToNext": 480, "statGrowth": { "maxHp": 6, "attack": 1, "maxResource": 2 } }
+  ],
+  "terminology": {
+    "currency": "guineas",
+    "resource": "Puff",
+    "xp": "Dream Motes"
+  },
+  "strings": {
+    "welcome": "The witching hour has come, {name}. Everyone is asleep... everyone except the things that go galloping in the dark. Welcome to {packName}!",
+    "deathMessage": "Everything goes squibbling black... You wake up on your little shelf bed in {room}, wobbly as a jelly but still in one piece.",
+    "deathPenalty": "Some rotten rotrasper pinched {amount} {currency} while you was snoozing.",
+    "levelUp": "Gloriumptious! You is now level {level}! You is feeling more swashboggling than ever!",
+    "abilityUnlocked": "Whoopsy-wiffling! You is learning {ability}!",
+    "combatFleeSuccess": "You skedaddle {direction} like a frightened cattlepiddler!",
+    "combatVictory": "{target} is walloped good and proper!",
+    "combatXp": "You gather up {amount} {xp}.",
+    "noCombatHere": "This is a nice and jumbly place. There will be no fighting and squabbling here!",
+    "questAccepted": "New adventure: {quest}",
+    "questCompleted": "Scrumdiddlyumptious! Adventure complete: {quest}",
+    "itemHeals": "You is feeling {amount} health more hopscotchy.",
+    "serviceHealed": "A warm golden phizzwizard swirls around you. You is right as rain and twice as splendiferous."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "test-mini",
+  "name": "Test Dungeon",
+  "version": "1.0.0",
+  "description": "Tiny fixture pack exercising every engine feature.",
+  "startRoomId": "start",
+  "respawnRoomId": "shrine",
+  "player": {
+    "name": "Tester",
+    "baseStats": { "maxHp": 30, "attack": 5, "defense": 2, "speed": 5, "maxResource": 10 },
+    "startingItems": [],
+    "startingGold": 20,
+    "startingAbilities": ["first_aid"]
+  },
+  "levelCurve": [
+    { "xpToNext": 20, "statGrowth": { "maxHp": 5, "attack": 1 }, "unlockAbilities": ["power_strike"] },
+    { "xpToNext": 30, "statGrowth": { "maxHp": 5, "defense": 1 } },
+    { "xpToNext": 50, "statGrowth": { "maxHp": 10, "attack": 2 } }
+  ],
+  "terminology": { "currency": "coins", "resource": "vigor", "xp": "experience" },
+  "strings": { "welcome": "Welcome to the Test Dungeon, {name}!" }
+}

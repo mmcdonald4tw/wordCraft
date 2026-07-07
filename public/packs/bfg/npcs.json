@@ -1,0 +1,427 @@
+[
+  {
+    "id": "winnie",
+    "name": "Whispery Winnie",
+    "aliases": ["winnie", "orphan"],
+    "description": "The smallest orphan in the dormitory, wide awake under her blanket with only her nose poking out. She sees everything and sleeps through nothing.",
+    "level": 1,
+    "stats": { "maxHp": 12, "attack": 1, "defense": 0, "speed": 3, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "winnie_talk",
+    "questsOffered": ["witching_hour", "snatched"]
+  },
+  {
+    "id": "bfg_village",
+    "name": "the enormous stranger",
+    "aliases": ["giant", "stranger", "bfg"],
+    "description": "A giant, but not a horrid one — you can tell by the eyes, which are kind and crinkly and rather worried. He carries a battered suitcase and a long trumpet, and he is looking at you the way you might look at a mouse that has caught YOU.",
+    "level": 2,
+    "stats": { "maxHp": 60, "attack": 8, "defense": 4, "speed": 8, "maxResource": 10 },
+    "xpReward": 0,
+    "dialogueId": "bfg_village_talk"
+  },
+  {
+    "id": "bfg",
+    "name": "the BFG",
+    "aliases": ["giant", "big friendly giant"],
+    "description": "The Big Friendly Giant: twenty-four feet of flapping ears, twinkling eyes and mangled grammar. He catches dreams, blows the good ones to sleeping children, and eats nothing but snozzcumbers because he refuses to guzzle human beans.",
+    "level": 10,
+    "stats": { "maxHp": 200, "attack": 20, "defense": 10, "speed": 10, "maxResource": 30 },
+    "xpReward": 0,
+    "dialogueId": "bfg_talk",
+    "questsOffered": [
+      "snozzcumber_supper",
+      "frobscottle",
+      "crow_cull",
+      "dream_catcher",
+      "golden_phizzwizard_hunt",
+      "trogglehumper",
+      "giant_trouble",
+      "dream_for_queen"
+    ],
+    "shop": {
+      "buys": true,
+      "sellMultiplier": 1,
+      "buyMultiplier": 0.5,
+      "stock": [
+        { "itemId": "snozzcumber", "price": 2 },
+        { "itemId": "frobscottle", "price": 6 },
+        { "itemId": "phizzwizard_jar" },
+        { "itemId": "nightmare_vial" },
+        { "itemId": "brass_poker" },
+        { "itemId": "butlers_carving_knife" },
+        { "itemId": "padded_jerkin" },
+        { "itemId": "golden_phizzwizard", "price": 60 }
+      ]
+    },
+    "services": [
+      {
+        "kind": "heal",
+        "price": 8,
+        "label": "Blow me a snoozy golden dream (8 guineas)",
+        "flavor": "The BFG puffs a shimmering dream over you. You is feeling tip-top and squiffling in no time."
+      }
+    ]
+  },
+  {
+    "id": "gutter_rat",
+    "name": "a gutter rat",
+    "aliases": ["rat"],
+    "description": "A rat the size of a loaf of bread, with whiskers like fuse wire and absolutely no manners.",
+    "level": 1,
+    "stats": { "maxHp": 14, "attack": 5, "defense": 0, "speed": 4, "maxResource": 0 },
+    "xpReward": 13,
+    "goldReward": [0, 2],
+    "lootTable": [{ "itemId": "shiny_pebble", "chance": 0.25 }],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} nips at {target}'s ankles", "{attacker} scrabbles at {target} with filthy claws"],
+      "death": "The gutter rat squeaks its last and flops over.",
+      "aggro": "A gutter rat streaks out from behind the dustbins, teeth first!"
+    }
+  },
+  {
+    "id": "stray_hound",
+    "name": "a stray hound",
+    "aliases": ["hound", "dog"],
+    "description": "A rangy, ragged dog with hungry eyes and a growl like a rusty gate. The witching hour makes it bold.",
+    "level": 2,
+    "stats": { "maxHp": 20, "attack": 7, "defense": 1, "speed": 5, "maxResource": 0 },
+    "xpReward": 18,
+    "goldReward": [1, 3],
+    "behavior": { "aggressive": true, "fleesBelowHpPct": 0.2 },
+    "combatFlavor": {
+      "attack": ["{attacker} snaps at {target} with yellow teeth", "{attacker} lunges and worries at {target}'s coat"],
+      "death": "The stray hound yelps and slinks down, done fighting for good.",
+      "aggro": "A stray hound bursts from the shadows with a horrible snarl!"
+    }
+  },
+  {
+    "id": "quarrelsome_crow",
+    "name": "a quarrelsome crow",
+    "aliases": ["crow"],
+    "description": "A crow the size of an umbrella with the temper of a wet cat. It screeches insults in crow language, most of them about you.",
+    "level": 2,
+    "stats": { "maxHp": 20, "attack": 7, "defense": 1, "speed": 5, "maxResource": 0 },
+    "xpReward": 18,
+    "goldReward": [0, 3],
+    "lootTable": [{ "itemId": "crow_feather", "chance": 0.9 }],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} dives at {target}, beak snapping", "{attacker} rakes at {target} with grabby claws"],
+      "death": "The crow drops in a puff of black feathers, still grumbling.",
+      "aggro": "A quarrelsome crow folds its wings and dives straight at your head!"
+    }
+  },
+  {
+    "id": "bone_scavenger",
+    "name": "a bone-scavenger",
+    "aliases": ["scavenger"],
+    "description": "A hunched, hairless creature all knuckles and appetite, snuffling through the bone heaps of Giant Country for leftovers of leftovers.",
+    "level": 3,
+    "stats": { "maxHp": 26, "attack": 9, "defense": 2, "speed": 4, "maxResource": 0 },
+    "xpReward": 23,
+    "goldReward": [2, 5],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.4 }],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} swipes at {target} with knobbled knuckles", "{attacker} snaps at {target} with a mouth of mismatched teeth"],
+      "death": "The bone-scavenger crumples into the gully with a dusty wheeze.",
+      "aggro": "A bone-scavenger looks up from its gnawing, decides you look fresher, and charges!"
+    }
+  },
+  {
+    "id": "boulder_beast",
+    "name": "a grumpy boulder-beast",
+    "aliases": ["boulder", "beast"],
+    "description": "A boulder with legs, teeth and a grudge. It has been sitting in the same spot for two hundred years and it liked it that way.",
+    "level": 4,
+    "stats": { "maxHp": 32, "attack": 11, "defense": 3, "speed": 2, "maxResource": 0 },
+    "xpReward": 28,
+    "goldReward": [3, 7],
+    "lootTable": [{ "itemId": "shiny_pebble", "chance": 0.5 }],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} grinds forward and bashes at {target}", "{attacker} spits gravel at {target}"],
+      "death": "The boulder-beast grumbles to a halt and becomes, at last, just a boulder.",
+      "aggro": "One of the boulders unfolds four stumpy legs and comes grinding toward you!"
+    }
+  },
+  {
+    "id": "winsome_dream",
+    "name": "a winsome dream",
+    "aliases": ["dream", "winsome"],
+    "description": "A fluttery golden glow the size of a kitten, trailing giggles and half a lullaby. Catching it in a jar does not hurt it a bit — the BFG promises.",
+    "level": 4,
+    "stats": { "maxHp": 20, "attack": 4, "defense": 0, "speed": 5, "maxResource": 0 },
+    "xpReward": 20,
+    "lootTable": [{ "itemId": "dream_jar", "chance": 1 }],
+    "behavior": { "aggressive": false },
+    "combatFlavor": {
+      "attack": ["{attacker} bumbles into {target} apologetically", "{attacker} flutters anxiously around {target}"],
+      "death": "Pop! The winsome dream tumbles neatly into a waiting jar, humming all the way."
+    }
+  },
+  {
+    "id": "trogglehumper",
+    "name": "a trogglehumper",
+    "aliases": ["nightmare"],
+    "description": "A fat, thunder-coloured nightmare buzzing with spite. If it ever reached a sleeping child it would bring the most frightful bad dreams, so squishing it is practically a public service.",
+    "level": 5,
+    "stats": { "maxHp": 38, "attack": 13, "defense": 4, "speed": 4, "maxResource": 12 },
+    "xpReward": 33,
+    "goldReward": [4, 9],
+    "lootTable": [
+      { "itemId": "trogglehumper_jar", "chance": 0.75 },
+      { "itemId": "nightmare_vial", "chance": 0.3 }
+    ],
+    "abilities": ["nightmare_grip"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} batters at {target} with cold clammy wings", "{attacker} shrieks a horrid half-dream at {target}"],
+      "death": "The trogglehumper bursts like a storm cloud and drizzles away to nothing.",
+      "aggro": "A trogglehumper boils out of the grey mist, buzzing with bad ideas!"
+    }
+  },
+  {
+    "id": "golden_wisp",
+    "name": "a golden phizzwizard",
+    "aliases": ["phizzwizard", "wisp"],
+    "description": "The rarest dream in all of Dream Country, blazing like a thimbleful of sunrise as it plays loop-the-loops above the hill. It is fast, but it is also terribly curious about you.",
+    "level": 6,
+    "stats": { "maxHp": 30, "attack": 5, "defense": 0, "speed": 6, "maxResource": 0 },
+    "xpReward": 40,
+    "lootTable": [{ "itemId": "golden_phizzwizard", "chance": 1 }],
+    "behavior": { "aggressive": false },
+    "combatFlavor": {
+      "attack": ["{attacker} showers {target} with startled sparkles", "{attacker} loops dizzily around {target}"],
+      "death": "Got it! The golden phizzwizard swirls into your jar, glowing like bottled morning."
+    }
+  },
+  {
+    "id": "bloodbottler",
+    "name": "the Bloodbottler",
+    "aliases": ["bloodbottler"],
+    "description": "Fifty feet of warty menace with skin like old sausage and breath that could curdle a pond. He is the one who came sniffing round the BFG's cave, and he has not forgotten the smell of you.",
+    "level": 6,
+    "stats": { "maxHp": 70, "attack": 17, "defense": 5, "speed": 4, "maxResource": 10 },
+    "xpReward": 76,
+    "goldReward": [10, 20],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} swipes a hand the size of a rowing boat at {target}", "{attacker} tries to pinch {target} up like a winkle"],
+      "death": "The Bloodbottler crashes down like a felled chimney, out cold and snoring horribly.",
+      "aggro": "The Bloodbottler's nostrils flare. 'I is smelling a HUMAN BEAN!' he roars, and lunges!"
+    }
+  },
+  {
+    "id": "bonecruncher",
+    "name": "the Bonecruncher",
+    "aliases": ["bonecruncher"],
+    "description": "A giant with jaws like a quarry crusher, famous for eating two human beans for supper every night, bones and all. He says the crunch is the best part.",
+    "level": 6,
+    "stats": { "maxHp": 70, "attack": 17, "defense": 5, "speed": 3, "maxResource": 10 },
+    "xpReward": 76,
+    "goldReward": [10, 20],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} snaps those terrible jaws at {target}", "{attacker} stamps a foot like a falling barn at {target}"],
+      "death": "The Bonecruncher topples backward into the hollow with an earth-shaking WHUMP.",
+      "aggro": "'CRUNCHY!' bellows the Bonecruncher, licking his lips as he spots you!"
+    }
+  },
+  {
+    "id": "childchewer",
+    "name": "the Childchewer",
+    "aliases": ["childchewer"],
+    "description": "A lanky horror with fingers like drainpipes, who prefers his suppers small and school-aged. You are exactly his favourite size.",
+    "level": 7,
+    "stats": { "maxHp": 80, "attack": 19, "defense": 6, "speed": 4, "maxResource": 10 },
+    "xpReward": 86,
+    "goldReward": [12, 24],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["swallomp"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} snatches at {target} with drainpipe fingers", "{attacker} takes a horrid chomping swipe at {target}"],
+      "death": "The Childchewer keels over into the feasting-field, thoroughly walloped.",
+      "aggro": "The Childchewer's head whips round. 'Snack-sized!' he gurgles, and comes galloping!"
+    }
+  },
+  {
+    "id": "meatdripper",
+    "name": "the Meatdripper",
+    "aliases": ["meatdripper"],
+    "description": "A drooling mountain of a giant who pretends to be a tree in city parks and waits for evening strollers. He is not a convincing tree, but he is a very patient one.",
+    "level": 7,
+    "stats": { "maxHp": 80, "attack": 19, "defense": 6, "speed": 3, "maxResource": 10 },
+    "xpReward": 86,
+    "goldReward": [12, 24],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} swings a branch-sized arm at {target}", "{attacker} tries to scoop {target} up like an apple"],
+      "death": "The Meatdripper falls over with all the grace of an actual tree. TIMBER.",
+      "aggro": "A 'tree' at the edge of the field opens two horrid eyes and charges!"
+    }
+  },
+  {
+    "id": "gizzardgulper",
+    "name": "the Gizzardgulper",
+    "aliases": ["gizzardgulper"],
+    "description": "A pot-bellied giant who lies on rooftops and plucks up human beans like sweeties off a tray. He gulps first and never bothers with questions.",
+    "level": 7,
+    "stats": { "maxHp": 80, "attack": 19, "defense": 6, "speed": 4, "maxResource": 10 },
+    "xpReward": 86,
+    "goldReward": [12, 24],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["swallomp"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} makes a horrid gulping grab at {target}", "{attacker} belly-flops toward {target} with a sound like a landslide"],
+      "death": "The Gizzardgulper flops onto a bone heap, gulped his last.",
+      "aggro": "The Gizzardgulper rolls off his heap with surprising speed, mouth already open!"
+    }
+  },
+  {
+    "id": "maidmasher",
+    "name": "the Maidmasher",
+    "aliases": ["maidmasher"],
+    "description": "A slab-fisted brute who mashes first and thinks later, if at all. His knuckles drag two deep furrows behind him wherever he goes.",
+    "level": 8,
+    "stats": { "maxHp": 90, "attack": 21, "defense": 7, "speed": 3, "maxResource": 10 },
+    "xpReward": 96,
+    "goldReward": [15, 28],
+    "lootTable": [
+      { "itemId": "giants_tooth", "chance": 0.8 },
+      { "itemId": "soldiers_sabre", "chance": 0.25 }
+    ],
+    "abilities": ["bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} brings a fist like a wardrobe down at {target}", "{attacker} mashes the ground where {target} was standing"],
+      "death": "The Maidmasher mashes himself flat into the dirt and stays there.",
+      "aggro": "The Maidmasher spots you, roars 'MASH IT!', and comes thundering!"
+    }
+  },
+  {
+    "id": "manhugger",
+    "name": "the Manhugger",
+    "aliases": ["manhugger"],
+    "description": "A long-armed giant whose hugs squeeze the puff clean out of a person. He thinks of himself as the affectionate one, which is the most frightening thing about him.",
+    "level": 8,
+    "stats": { "maxHp": 90, "attack": 21, "defense": 7, "speed": 4, "maxResource": 10 },
+    "xpReward": 96,
+    "goldReward": [15, 28],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 0.8 }],
+    "abilities": ["swallomp"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} spreads both enormous arms and grabs at {target}", "{attacker} tries to gather {target} up in a horrid cuddle"],
+      "death": "The Manhugger hugs the ground instead, and does not get up.",
+      "aggro": "'COME TO MANHUGGER!' booms the giant, arms wide, sprinting straight at you!"
+    }
+  },
+  {
+    "id": "butcher_boy",
+    "name": "the Butcher Boy",
+    "aliases": ["butcher"],
+    "description": "The tidiest of the nine giants, which means he wipes his chin AFTER supper. He keeps his guzzle pit organised: doors for chopping boards, a lamppost for a skewer, and a special shelf for seconds.",
+    "level": 8,
+    "stats": { "maxHp": 90, "attack": 21, "defense": 7, "speed": 4, "maxResource": 10 },
+    "xpReward": 96,
+    "goldReward": [15, 28],
+    "lootTable": [
+      { "itemId": "giants_tooth", "chance": 0.8 },
+      { "itemId": "guards_breastplate", "chance": 0.15 }
+    ],
+    "abilities": ["bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} swings the lamppost-skewer at {target}", "{attacker} tries to pop {target} onto the chopping board"],
+      "death": "The Butcher Boy collapses into his own larder with a clatter of barn doors.",
+      "aggro": "The Butcher Boy looks up from his chopping board and smiles a terrible tidy smile!"
+    }
+  },
+  {
+    "id": "fleshlumpeater",
+    "name": "the Fleshlumpeater",
+    "aliases": ["fleshlumpeater", "flesh"],
+    "description": "The biggest, horridest and hungriest of all nine giants — fifty-four feet of appetite squatting in the Far Pass. He guzzles more human beans than the other eight put together, and he is VERY proud of it.",
+    "level": 9,
+    "stats": { "maxHp": 100, "attack": 23, "defense": 8, "speed": 5, "maxResource": 14 },
+    "xpReward": 126,
+    "goldReward": [30, 60],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 1 }],
+    "abilities": ["swallomp", "bonecrunch"],
+    "behavior": { "aggressive": true },
+    "combatFlavor": {
+      "attack": ["{attacker} brings down a fist the size of a garden shed at {target}", "{attacker} tries to pluck {target} up between finger and thumb"],
+      "death": "The Fleshlumpeater sways, gurgles 'I is not feeling very swashboggling...' and hits the pass like an avalanche.",
+      "aggro": "The Fleshlumpeater rises out of the pass, blotting out the sky. 'FLESHLUMPEATER IS HUNGRY!'"
+    }
+  },
+  {
+    "id": "fleshlumpeater_cornered",
+    "name": "the cornered Fleshlumpeater",
+    "aliases": ["fleshlumpeater", "giant"],
+    "description": "The great brute himself, dragged to London in nets and ropes — but he has chewed halfway through the rigging and his little furious eyes are fixed on you. One good lunge and he will be loose among the human beans.",
+    "level": 10,
+    "stats": { "maxHp": 110, "attack": 24, "defense": 8, "speed": 4, "maxResource": 16 },
+    "xpReward": 160,
+    "goldReward": [50, 80],
+    "lootTable": [{ "itemId": "giants_tooth", "chance": 1 }],
+    "abilities": ["swallomp", "bonecrunch"],
+    "behavior": { "aggressive": false },
+    "dialogueId": "flesh_cornered_talk",
+    "combatFlavor": {
+      "attack": ["{attacker} thrashes against the ropes and swings a freed fist at {target}", "{attacker} snaps at {target} like a whale after a sardine"],
+      "death": "With a last titanic groan the Fleshlumpeater slumps into the rose beds, finished at last. The soldiers cheer themselves hoarse.",
+      "aggro": "The ropes SNAP! The Fleshlumpeater tears free and turns on you!"
+    }
+  },
+  {
+    "id": "queen",
+    "name": "the Queen of England",
+    "aliases": ["queen", "majesty"],
+    "description": "Her Majesty herself, upright at the breakfast table in a lavender dressing gown, taking the arrival of giants and windowsill children with magnificent calm. Her tea has not even gone cold.",
+    "level": 9,
+    "stats": { "maxHp": 40, "attack": 2, "defense": 2, "speed": 3, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "queen_talk",
+    "questsOffered": ["royal_breakfast", "great_capture"]
+  },
+  {
+    "id": "mr_tibbs",
+    "name": "Mr Tibbs",
+    "aliases": ["tibbs", "butler"],
+    "description": "The Palace butler, a man for whom no crisis is large enough to wrinkle a lapel. He has just arranged breakfast for a twenty-four-foot guest using four grandfather clocks and a ping-pong table, and he is quietly rather pleased about it.",
+    "level": 9,
+    "stats": { "maxHp": 35, "attack": 2, "defense": 2, "speed": 4, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "tibbs_talk",
+    "services": [
+      {
+        "kind": "heal",
+        "price": 10,
+        "label": "A proper cooked breakfast, miss (10 guineas)",
+        "flavor": "Eggs, bacon, sausages, fried bread and a silver pot of hot chocolate. You feel entirely reassembled."
+      }
+    ]
+  },
+  {
+    "id": "head_of_army",
+    "name": "the Head of the Army",
+    "aliases": ["general", "head"],
+    "description": "A general so decorated he clinks when he salutes. He has nine helicopters, four miles of rope, and absolutely no idea what he would have done without you.",
+    "level": 10,
+    "stats": { "maxHp": 60, "attack": 10, "defense": 5, "speed": 4, "maxResource": 0 },
+    "xpReward": 0,
+    "dialogueId": "general_talk"
+  }
+]

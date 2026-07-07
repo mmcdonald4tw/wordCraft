@@ -1,0 +1,62 @@
+[
+  {
+    "id": "village",
+    "name": "The Village at the Witching Hour",
+    "levelRange": [1, 2],
+    "ambientMessages": [
+      "A brilliant moonbeam slants through a gap in the clouds.",
+      "Somewhere far off, a dog barks once and thinks better of it.",
+      "The whole village is dead asleep. The silence is thick as porridge."
+    ]
+  },
+  {
+    "id": "cave",
+    "name": "The BFG's Cave",
+    "levelRange": [2, 10],
+    "ambientMessages": [
+      "Thousands of dream jars wink and glimmer on their shelves.",
+      "A soft snortling hum drifts through the cave, like a dream talking in its sleep.",
+      "Somewhere a jar goes 'plink' as a dream turns over inside it."
+    ]
+  },
+  {
+    "id": "giantcountry",
+    "name": "Giant Country",
+    "levelRange": [2, 4],
+    "ambientMessages": [
+      "The wind comes galloping across the wastes, hooting like a phantom.",
+      "The ground shivers, ever so slightly, as if something enormous rolled over in its sleep.",
+      "Blue rocks the size of houses lie scattered about like a giant's dropped marbles."
+    ]
+  },
+  {
+    "id": "dreamcountry",
+    "name": "Dream Country",
+    "levelRange": [4, 6],
+    "ambientMessages": [
+      "The mist swirls in slow silver ribbons. Everything is soft and misty-flisty.",
+      "A faint buzzing hum passes by, like music heard from the bottom of a warm bath.",
+      "Little glimmers of light wobble through the fog, here and gone again."
+    ]
+  },
+  {
+    "id": "giantterritory",
+    "name": "The Giants' Territory",
+    "levelRange": [6, 9],
+    "ambientMessages": [
+      "A snore like a thunderstorm rumbles over the hills.",
+      "The air smells of old socks and worse. Much, much worse.",
+      "Fifty-foot footprints pock the earth in every direction."
+    ]
+  },
+  {
+    "id": "london",
+    "name": "London at Dawn",
+    "levelRange": [9, 10],
+    "ambientMessages": [
+      "Milk floats rattle somewhere in the waking streets.",
+      "A blackbird tries out the first song of the morning.",
+      "The sky over the rooftops turns from ink to pale pearly grey."
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "sneak",
+    "name": "Sneak",
+    "description": "Do what orphans do best: go small, go quiet, and let trouble swing at the place you just left.",
+    "resourceCost": 2,
+    "cooldownRounds": 2,
+    "effects": [
+      { "kind": "applyStatus", "status": "defend", "duration": 2, "potency": 1, "target": "self", "chance": 1 }
+    ],
+    "flavor": "{attacker} slips into the shadows, small and silent as a mouse in slippers.",
+    "usableBy": "player"
+  },
+  {
+    "id": "whizzpopper",
+    "name": "Whizzpopper",
+    "description": "Frobscottle bubbles go down, not up, and eventually they must go SOMEWHERE. Devastating at close range; occasionally stuns the enemy with sheer astonishment.",
+    "resourceCost": 4,
+    "cooldownRounds": 2,
+    "effects": [
+      { "kind": "damage", "multiplier": 1.5 },
+      { "kind": "applyStatus", "status": "stun", "duration": 1, "potency": 1, "target": "enemy", "chance": 0.3 }
+    ],
+    "flavor": "{attacker} lets rip a thunderous whizzpopper at {target}! The very air wobbles with the gloriumptious BANG!",
+    "usableBy": "player"
+  },
+  {
+    "id": "dream_blow",
+    "name": "Dream Blow",
+    "description": "A dream-catcher's trick: blow a fistful of half-caught dream straight into the enemy's face. Very confusing, very concussive.",
+    "resourceCost": 5,
+    "cooldownRounds": 2,
+    "effects": [{ "kind": "damage", "multiplier": 2 }],
+    "flavor": "{attacker} blows a swirling gust of raw dream at {target}, who briefly believes it is a walrus!",
+    "usableBy": "player"
+  },
+  {
+    "id": "gobblefunk_gab",
+    "name": "Gobblefunk Gab",
+    "description": "Unleash a torrent of the BFG's most bamboozling vocabulary. The enemy grows weak with confusion trying to work out what a 'grobsquiffler' is.",
+    "resourceCost": 4,
+    "cooldownRounds": 3,
+    "effects": [
+      { "kind": "applyStatus", "status": "weakened", "duration": 3, "potency": 2, "target": "enemy", "chance": 1 }
+    ],
+    "flavor": "{attacker} calls {target} a 'squinky little swizzfiggling grobsquiffler'! {target} sags, utterly flummoxed.",
+    "usableBy": "player"
+  },
+  {
+    "id": "swollop_strike",
+    "name": "Swollop Strike",
+    "description": "The mightiest wallop a human bean can wallop, taught by watching giants and doing the exact opposite of their footwork.",
+    "resourceCost": 8,
+    "cooldownRounds": 4,
+    "effects": [{ "kind": "damage", "multiplier": 3 }],
+    "flavor": "{attacker} winds up and SWOLLOPS {target} with everything from toes to eyebrows!",
+    "usableBy": "player"
+  },
+  {
+    "id": "swallomp",
+    "name": "Swallomp",
+    "description": "A giant's favourite move: grab, squeeze, and attempt to swallow whole.",
+    "resourceCost": 3,
+    "cooldownRounds": 3,
+    "effects": [{ "kind": "damage", "multiplier": 1.5 }],
+    "flavor": "{attacker} tries to swallomp {target} whole, teeth clashing like dustbin lids!",
+    "usableBy": "npc"
+  },
+  {
+    "id": "bonecrunch",
+    "name": "Bonecrunch",
+    "description": "A grinding, crushing blow that leaves the victim feeling distinctly rearranged.",
+    "resourceCost": 3,
+    "cooldownRounds": 3,
+    "effects": [
+      { "kind": "damage", "multiplier": 1.2 },
+      { "kind": "applyStatus", "status": "weakened", "duration": 2, "potency": 1, "target": "enemy", "chance": 0.6 }
+    ],
+    "flavor": "{attacker} crunches down at {target} with a sound like a tree going through a mangle!",
+    "usableBy": "npc"
+  },
+  {
+    "id": "nightmare_grip",
+    "name": "Nightmare Grip",
+    "description": "The trogglehumper wraps its victim in clammy half-dreams of school dinners and endless Mondays.",
+    "resourceCost": 2,
+    "cooldownRounds": 3,
+    "effects": [
+      { "kind": "damage", "multiplier": 1 },
+      { "kind": "applyStatus", "status": "poison", "duration": 2, "potency": 1, "target": "enemy", "chance": 1 },
+      { "kind": "applyStatus", "status": "weakened", "duration": 2, "potency": 1, "target": "enemy", "chance": 0.5 }
+    ],
+    "flavor": "{attacker} wraps {target} in a cold, clammy nightmare about arriving at school with no shoes on!",
+    "usableBy": "npc"
+  }
+]

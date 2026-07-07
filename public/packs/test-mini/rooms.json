@@ -1,0 +1,56 @@
+[
+  {
+    "id": "start",
+    "zoneId": "testzone",
+    "title": "Dusty Cell",
+    "description": "A small stone cell. Someone left in a hurry.",
+    "exits": { "n": { "to": "hall" } },
+    "items": [{ "itemId": "brass_key" }, { "itemId": "rusty_sword" }]
+  },
+  {
+    "id": "hall",
+    "zoneId": "testzone",
+    "title": "Great Hall",
+    "description": "A broad hall with worn banners. Passages lead everywhere.",
+    "exits": {
+      "s": { "to": "start" },
+      "n": { "to": "arena" },
+      "w": { "to": "shrine" },
+      "e": {
+        "to": "vault",
+        "door": { "id": "vault_door", "description": "iron vault door", "closed": true, "locked": true, "keyItemId": "brass_key" }
+      }
+    }
+  },
+  {
+    "id": "vault",
+    "zoneId": "testzone",
+    "title": "Old Vault",
+    "description": "Cobwebbed shelves and a single locked chest.",
+    "exits": {
+      "w": {
+        "to": "hall",
+        "door": { "id": "vault_door", "description": "iron vault door", "closed": true, "locked": true, "keyItemId": "brass_key" }
+      }
+    },
+    "items": [{ "itemId": "treasure" }],
+    "spawns": [{ "npcId": "guard" }]
+  },
+  {
+    "id": "arena",
+    "zoneId": "testzone",
+    "title": "Rat Arena",
+    "description": "Scratched sand and gnawed bones. Things skitter in the dark.",
+    "exits": { "s": { "to": "hall" } },
+    "spawns": [{ "npcId": "rat", "count": 2, "respawnSeconds": 30 }]
+  },
+  {
+    "id": "shrine",
+    "zoneId": "testzone",
+    "title": "Quiet Shrine",
+    "description": "Candlelight and calm. Nothing dares fight here.",
+    "safe": true,
+    "exits": { "e": { "to": "hall" } },
+    "spawns": [{ "npcId": "elder" }]
+  }
+]

@@ -1,0 +1,239 @@
+[
+  {
+    "id": "sharpened_stick",
+    "kind": "weapon",
+    "name": "sharpened stick",
+    "aliases": ["stick"],
+    "description": "A stout stick whittled to a point. Not exactly a sword, but a human bean must start somewhere.",
+    "value": 6,
+    "attack": 2,
+    "hitFlavor": ["{attacker} jabs the sharpened stick at {target}", "{attacker} gives {target} a good pointy poke"]
+  },
+  {
+    "id": "brass_poker",
+    "kind": "weapon",
+    "name": "brass poker",
+    "aliases": ["poker"],
+    "description": "A fireplace poker with a satisfying heft and a curly handle. Excellent for prodding things that need prodding.",
+    "value": 18,
+    "attack": 3,
+    "hitFlavor": ["{attacker} wallops {target} with the brass poker", "{attacker} gives {target} a thorough pokering"]
+  },
+  {
+    "id": "butlers_carving_knife",
+    "kind": "weapon",
+    "name": "butler's carving knife",
+    "aliases": ["knife", "carving knife"],
+    "description": "A gleaming silver carving knife, borrowed (the BFG insists 'borrowed') from a very fancy human bean kitchen. It could carve a Sunday roast or a Tuesday nightmare.",
+    "value": 35,
+    "attack": 4,
+    "hitFlavor": ["{attacker} slices at {target} with the carving knife", "{attacker} carves a piece off {target}'s dignity"]
+  },
+  {
+    "id": "soldiers_sabre",
+    "kind": "weapon",
+    "name": "soldier's sabre",
+    "aliases": ["sabre", "sword"],
+    "description": "A proper cavalry sabre, bright and curved and singing when it swings. Just the thing for a small girl with enormous business to attend to.",
+    "value": 70,
+    "attack": 6,
+    "hitFlavor": ["{attacker} sweeps the sabre at {target}", "{attacker} gives {target} a swishing slash"]
+  },
+  {
+    "id": "golden_trumpet",
+    "kind": "weapon",
+    "name": "golden trumpet dream-blower",
+    "aliases": ["trumpet", "dream-blower", "dream blower"],
+    "description": "A dream-blowing trumpet of solid gold, a royal thank-you gift. When swung it hums with the weight of ten thousand good dreams, and when it connects, nightmares simply give up.",
+    "value": 200,
+    "attack": 8,
+    "speedMod": 1,
+    "hitFlavor": ["{attacker} swings the golden trumpet at {target} with a glorious BONNNG", "{attacker} bonks {target} with the full weight of royal gratitude"]
+  },
+  {
+    "id": "nightgown",
+    "kind": "armor",
+    "name": "flannel nightgown",
+    "aliases": ["gown"],
+    "description": "A sensible orphanage nightgown. It is not armour, exactly, but it is warm and it is yours.",
+    "value": 4,
+    "defense": 1
+  },
+  {
+    "id": "wool_coat",
+    "kind": "armor",
+    "name": "wool coat",
+    "aliases": ["coat"],
+    "description": "A thick grey wool coat two sizes too big, which is the correct size for adventures.",
+    "value": 14,
+    "defense": 2
+  },
+  {
+    "id": "padded_jerkin",
+    "kind": "armor",
+    "name": "padded jerkin",
+    "aliases": ["jerkin"],
+    "description": "A quilted jerkin the BFG stitched from an old dream-jar polishing cloth. Surprisingly whack-proof.",
+    "value": 30,
+    "defense": 3
+  },
+  {
+    "id": "guards_breastplate",
+    "kind": "armor",
+    "name": "guard's breastplate",
+    "aliases": ["breastplate"],
+    "description": "A palace guard's ceremonial breastplate, hastily cut down to Sophie size by the royal armourer. Gleams like a mirror and stops a giant's fingernail cold.",
+    "value": 80,
+    "defense": 5
+  },
+  {
+    "id": "snozzcumber",
+    "kind": "consumable",
+    "name": "snozzcumber",
+    "aliases": ["cucumber"],
+    "description": "A knobbly, warty, black-and-white striped vegetable as long as your arm. The only thing that grows in Giant Country, and it tastes like it knows it.",
+    "value": 2,
+    "useVerb": "eat",
+    "useFlavor": "Disgusterous! It tastes of frogskins and rotten fish! But it does fill the hole.",
+    "effects": [{ "kind": "heal", "amount": 6 }]
+  },
+  {
+    "id": "frobscottle",
+    "kind": "consumable",
+    "name": "bottle of frobscottle",
+    "aliases": ["bottle"],
+    "description": "A tall bottle of pale green fizzy delight. The bubbles go DOWN instead of up, with predictable and glorious consequences.",
+    "value": 8,
+    "useVerb": "drink",
+    "useFlavor": "The bubbles rumble downward... and you lift an inch off the ground on a magnificent whizzpopper! You feel splendiferous.",
+    "effects": [
+      { "kind": "restoreResource", "amount": 8 },
+      { "kind": "applyStatus", "status": "hasted", "duration": 3, "potency": 1, "target": "self" }
+    ]
+  },
+  {
+    "id": "phizzwizard_jar",
+    "kind": "consumable",
+    "name": "phizzwizard jar",
+    "aliases": ["jar of phizzwizard"],
+    "description": "A glass jar holding a lovely golden-pink dream that hums a small happy tune. Uncorking it near your nose is better than a week of holidays.",
+    "value": 15,
+    "useVerb": "uncork",
+    "useFlavor": "The dream swirls out and wraps around you like a warm bath full of giggles.",
+    "effects": [{ "kind": "heal", "amount": 25 }]
+  },
+  {
+    "id": "golden_phizzwizard",
+    "kind": "consumable",
+    "name": "golden phizzwizard",
+    "aliases": ["phizzwizard"],
+    "description": "The rarest and most gloriumptious dream there is, blazing like bottled sunrise. One whiff and you could wrestle a rhinostossterus.",
+    "value": 50,
+    "useVerb": "uncork",
+    "useFlavor": "Golden light floods through you from toes to eyebrows. You feel absolutely swashboggling!",
+    "effects": [
+      { "kind": "heal", "amount": 60 },
+      { "kind": "applyStatus", "status": "strengthened", "duration": 3, "potency": 2, "target": "self" }
+    ]
+  },
+  {
+    "id": "trogglehumper_jar",
+    "kind": "consumable",
+    "name": "trogglehumper jar",
+    "aliases": ["nightmare jar"],
+    "description": "A jar containing a furious, thrashing nightmare the colour of thunderclouds. The label reads: 'DO NOT OPEN. UNLESS AT SOMEBODY.'",
+    "value": 20,
+    "useVerb": "hurl",
+    "useFlavor": "The jar shatters and the nightmare bursts out shrieking, all claws and cold sweat!",
+    "effects": [
+      { "kind": "damage", "amount": 15 },
+      { "kind": "applyStatus", "status": "weakened", "duration": 3, "potency": 2, "target": "enemy" }
+    ]
+  },
+  {
+    "id": "nightmare_vial",
+    "kind": "consumable",
+    "name": "nightmare vial",
+    "aliases": ["vial"],
+    "description": "A slim vial of concentrated bad dream, swirling grey-green. Strictly for throwing, never for sniffing.",
+    "value": 12,
+    "useVerb": "smash",
+    "useFlavor": "The vial pops with a whiff of school dinners and dentist drills!",
+    "effects": [
+      { "kind": "damage", "amount": 8 },
+      { "kind": "applyStatus", "status": "poison", "duration": 3, "potency": 2, "target": "enemy" }
+    ]
+  },
+  {
+    "id": "dormitory_key",
+    "kind": "key",
+    "name": "dormitory key",
+    "aliases": ["key"],
+    "description": "The spare key to the dormitory door, kept hidden in a sock under the loose floorboard. Mrs Clonkers would confiscate your ears if she knew.",
+    "value": 0
+  },
+  {
+    "id": "palace_pass",
+    "kind": "key",
+    "name": "royal palace pass",
+    "aliases": ["pass"],
+    "description": "A wax-sealed letter of introduction in the BFG's enormous wobbly handwriting: 'PLEEZ LET IN THE SMALL BEAN SOPHIE. SHE IS COMING ABOUT THE GIANTS. MOST URGENT. SIGNED, A FRENDLY WELL-WISHER (24 FT).'",
+    "value": 0
+  },
+  {
+    "id": "mixed_dream",
+    "kind": "quest",
+    "name": "the mixed dream",
+    "aliases": ["dream"],
+    "description": "A masterpiece of dream-mixing in a single golden jar: a dream about nine horrid giants, a brave little girl, and exactly what the Queen of England must do about it all. Handle with enormous care.",
+    "value": 0
+  },
+  {
+    "id": "queens_letter",
+    "kind": "quest",
+    "name": "the Queen's letter",
+    "aliases": ["letter"],
+    "description": "A crisp royal letter sealed with red wax, ordering the Head of the Army to prepare the greatest capture expedition in history. It smells faintly of marmalade.",
+    "value": 0
+  },
+  {
+    "id": "dream_mixing_bowl",
+    "kind": "quest",
+    "name": "dream-mixing bowl",
+    "aliases": ["bowl"],
+    "description": "An eggcup-sized copper bowl (eggcup-sized for a giant) in which the BFG taught you to swirl dreams together. Your very own, to keep forever.",
+    "value": 0
+  },
+  {
+    "id": "dream_jar",
+    "kind": "junk",
+    "name": "winsome dream jar",
+    "aliases": ["winsome jar"],
+    "description": "A jar holding a small, cheerful dream that turns slow somersaults and hums to itself. Sleepers everywhere are waiting for one just like it.",
+    "value": 8
+  },
+  {
+    "id": "crow_feather",
+    "kind": "junk",
+    "name": "crow feather",
+    "aliases": ["feather"],
+    "description": "A glossy black feather as long as your forearm, still faintly muttering rude remarks.",
+    "value": 2
+  },
+  {
+    "id": "giants_tooth",
+    "kind": "junk",
+    "name": "giant's tooth",
+    "aliases": ["tooth"],
+    "description": "A yellowed molar the size of a bucket. Collectors of horrid curiosities pay handsomely for these.",
+    "value": 12
+  },
+  {
+    "id": "shiny_pebble",
+    "kind": "junk",
+    "name": "shiny pebble",
+    "aliases": ["pebble"],
+    "description": "A smooth pebble that catches the moonlight. Not valuable, exactly, but very satisfying to own.",
+    "value": 3
+  }
+]

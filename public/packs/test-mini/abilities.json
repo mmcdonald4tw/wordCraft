@@ -1,0 +1,35 @@
+[
+  {
+    "id": "first_aid",
+    "name": "First Aid",
+    "description": "Patch yourself up mid-fight or after.",
+    "resourceCost": 3,
+    "cooldownRounds": 1,
+    "effects": [{ "kind": "heal", "amount": 8 }],
+    "flavor": "{attacker} hastily wraps a bandage.",
+    "usableBy": "player"
+  },
+  {
+    "id": "power_strike",
+    "name": "Power Strike",
+    "description": "A mighty blow for double damage.",
+    "resourceCost": 4,
+    "cooldownRounds": 2,
+    "effects": [{ "kind": "damage", "multiplier": 2 }],
+    "flavor": "{attacker} winds up a mighty strike on {target}!",
+    "usableBy": "player"
+  },
+  {
+    "id": "gnaw",
+    "name": "Gnaw",
+    "description": "A filthy bite that sickens the victim.",
+    "resourceCost": 0,
+    "cooldownRounds": 3,
+    "effects": [
+      { "kind": "damage", "multiplier": 1 },
+      { "kind": "applyStatus", "status": "poison", "duration": 2, "potency": 1, "target": "enemy", "chance": 1 }
+    ],
+    "flavor": "{attacker} sinks filthy teeth into {target}!",
+    "usableBy": "npc"
+  }
+]

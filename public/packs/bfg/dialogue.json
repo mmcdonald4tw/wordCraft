@@ -1,0 +1,280 @@
+[
+  {
+    "id": "winnie_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "Psst! Sophie! You're awake too? It's the witching hour — the time when all the dark things come out while everyone else is asleep. I heard something ENORMOUS breathing in the street. Cross my heart.",
+        "choices": [
+          { "text": "Something enormous? Like what?", "next": "enormous" },
+          { "text": "How do we get out? The door's locked.", "next": "key" },
+          { "text": "Go back to sleep, Winnie.", "next": "sleep" }
+        ]
+      },
+      "enormous": {
+        "text": "Bigger than a lamppost. Bigger than a HOUSE. I saw a shadow slide past the window with a long trumpet thing in its hand. If you go looking, take something pointy and don't let it see you seeing it.",
+        "choices": [
+          { "text": "Then I shall go and look.", "next": "hello" }
+        ]
+      },
+      "key": {
+        "text": "Mrs Clonkers keeps the spare key in a sock under the loose floorboard, right there by your bed. She thinks nobody knows. EVERYBODY knows.",
+        "choices": [
+          { "text": "Under the floorboard. Got it.", "next": "hello" }
+        ]
+      },
+      "sleep": {
+        "text": "Sleep? At the witching hour? Not likely. I shall keep watch from under this blanket, very bravely.",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "bfg_village_talk",
+    "start": "caught",
+    "nodes": {
+      "caught": {
+        "text": "The giant freezes, then bends down until one enormous kind eye is level with you. 'Oh, bugswallop,' he whispers, in a voice like faraway thunder trying to be polite. 'You is SEEING me. Human beans is never supposed to be seeing me.'",
+        "choices": [
+          { "text": "Who... what ARE you?", "next": "who" },
+          { "text": "What's that trumpet for?", "next": "trumpet" },
+          {
+            "text": "I suppose you'll have to take me with you, then.",
+            "conditions": [{ "kind": "questState", "questId": "snatched", "state": "completed" }],
+            "next": "snatch"
+          }
+        ]
+      },
+      "who": {
+        "text": "'I is a giant, as you is plainly seeing. But I is not one of the horrid guzzling ones! I is the nice and jumbly one. Still...' His ears droop. 'You has seen me. And if a human bean is seeing a giant, the giant is having no choosings at all about what comes next.'",
+        "choices": [
+          { "text": "What comes next?", "next": "caught" }
+        ]
+      },
+      "trumpet": {
+        "text": "'This is my dream-blower! I is blowing lovely golden dreams through windows into sleeping chiddlers. That is my job, you see. Tonight I is delivering a dream about a phizz-whizzing bicycle to the little boy at number twelve.'",
+        "choices": [
+          { "text": "That's rather wonderful, actually.", "next": "caught" }
+        ]
+      },
+      "snatch": {
+        "text": "'I is dreadfully sorry about this,' he says, and a hand the size of a rowing boat wraps you gently in a blanket. 'But you is seeing me, and I cannot be letting you blab to the whole wide world. Hold on tight, little chiddler — we is going lickety-splick to Giant Country!'",
+        "choices": [
+          {
+            "text": "Hold on tight!",
+            "effects": [
+              { "kind": "setFlag", "flag": "snatched_away", "value": true },
+              { "kind": "teleport", "roomId": "cave_main" }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bfg_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "'Ah, there you is, little Sophie!' The BFG's ears give a happy flap. 'Is you hungry? Is you frightened? Is you wanting to hear about dreams? I is all ears. I is MOSTLY ears, if we is being honest.'",
+        "choices": [
+          { "text": "Tell me about yourself.", "next": "who" },
+          { "text": "Tell me about the other giants.", "next": "giants" },
+          { "text": "What are all these jars?", "next": "dreams" },
+          { "text": "What do snozzcumbers actually taste like?", "next": "snozz" },
+          {
+            "text": "The dream is mixed. Take me to the Queen!",
+            "conditions": [
+              { "kind": "questState", "questId": "dream_for_queen", "state": "active" },
+              { "kind": "flag", "flag": "visited_london", "value": false }
+            ],
+            "next": "london_plan"
+          },
+          {
+            "text": "Whizz me to London, please!",
+            "conditions": [{ "kind": "flag", "flag": "visited_london", "value": true }],
+            "next": "off_to_london"
+          },
+          {
+            "text": "Carry me back to Giant Country, please!",
+            "conditions": [{ "kind": "flag", "flag": "visited_london", "value": true }],
+            "next": "back_to_cave"
+          },
+          { "text": "I is off exploring. Toodle-oo!", "next": "farewell" }
+        ]
+      },
+      "who": {
+        "text": "'I is the Big Friendly Giant! The BFG, for shortness. I is the only giant what is refusing to guzzle human beans. The others is calling me a runty little grobsquiffler for it, but I is not caring a bugswallop. Beans is people, and people is NOT food.'",
+        "choices": [
+          { "text": "You're the nicest kidnapper I've ever met.", "next": "hello" }
+        ]
+      },
+      "giants": {
+        "text": "The BFG's face goes grave as a gravestone. 'Nine of them is living over the hills. Fleshlumpeater, Bloodbottler, Bonecruncher and all the rest. Every night they is galloping off to guzzle human beans from their beds. I is hearing the whole world's weeping with these ears, Sophie. Something is having to be done about it.'",
+        "choices": [
+          { "text": "Then we shall do something about it.", "next": "hello" }
+        ]
+      },
+      "dreams": {
+        "text": "'Dreams!' He lifts a jar where something golden turns a lazy somersault. 'I is catching them in Dream Country with my net. The good ones — phizzwizards and winksquifflers — I is blowing into sleeping chiddlers' bedrooms. The bad ones, the trogglehumpers...' he shudders, '...them I is keeping locked up tight, or squishing.'",
+        "choices": [
+          { "text": "Could dreams be MIXED together?", "next": "mixing" }
+        ]
+      },
+      "mixing": {
+        "text": "'Ho-ho! Now you is thinking like a proper dream-catcher! Yes indeedy — you is swirling a bit of this dream and a bit of that dream in a bowl, and you is making a dream that says EXACTLY what you is wanting it to say. A dream so real the dreamer is believing every word of it forever and always.'",
+        "choices": [
+          { "text": "That gives me a wonderful idea.", "next": "hello" }
+        ]
+      },
+      "snozz": {
+        "text": "'Snozzcumbers?' He pulls a face like a crumpled paper bag. 'They is tasting of frogskins! Of rotten fish! Of cockroaches and slime wanglers! They is utterly DISGUSTEROUS. But a giant what won't eat human beans is having to eat SOMETHING, so snozzcumbers it is, breakfast, lunch and supper.' He sighs enormously. 'Have one. You is getting used to it in ten or twenty years.'",
+        "choices": [
+          { "text": "I'll... look forward to that.", "next": "hello" }
+        ]
+      },
+      "london_plan": {
+        "text": "'Right then!' The BFG tucks the golden jar into his suitcase with tremendous care. 'We is galloping to London before the sun is up. I is blowing this dream into the Queen of England's bedroom, and you, little Sophie, is sitting on her windowsill so she is knowing every word of it is TRUE. Here — I is writing you a proper letter for the gate-beans.' He presses a wax-sealed paper into your hands.",
+        "choices": [
+          {
+            "text": "Let's go — run like the wind!",
+            "effects": [
+              { "kind": "giveItem", "itemId": "palace_pass" },
+              { "kind": "setFlag", "flag": "visited_london", "value": true },
+              { "kind": "teleport", "roomId": "hyde_park" }
+            ]
+          },
+          { "text": "Not just yet — I need to prepare.", "next": "hello" }
+        ]
+      },
+      "off_to_london": {
+        "text": "'Hold tight to my ear!' The BFG scoops you up and the world blurs into whooshing dark — hedges, oceans, motorways — until his great feet touch down soft as slippers on wet London grass.",
+        "choices": [
+          {
+            "text": "Whee!",
+            "effects": [{ "kind": "teleport", "roomId": "hyde_park" }]
+          }
+        ]
+      },
+      "back_to_cave": {
+        "text": "'Homeward it is!' One gigantic step over the Serpentine, a hop across the sea, and the grey hills of Giant Country come rushing up to meet you. The cave smells of snozzcumbers and safety.",
+        "choices": [
+          {
+            "text": "Home again.",
+            "effects": [{ "kind": "teleport", "roomId": "cave_main" }]
+          }
+        ]
+      },
+      "farewell": {
+        "text": "'Mind how you is going, little chiddler! If any giant is coming near, you is running back here quick as a frisky whiffling. This cave is the one place in all Giant Country where nothing horrid is ever reaching you.'",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "queen_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "The Queen sets down her teacup with perfect composure. 'Good morning, my dear. I dreamed of you, you know — you and your very large friend. And then I opened my eyes and there you both were. One learns, in my position, to take these things in one's stride.'",
+        "choices": [
+          { "text": "It was all true, Your Majesty. Every word.", "next": "true" },
+          {
+            "text": "Is England safe now, ma'am?",
+            "conditions": [{ "kind": "flag", "flag": "giants_captured", "value": true }],
+            "next": "after"
+          },
+          { "text": "Curtsy and withdraw politely.", "next": "bye" }
+        ]
+      },
+      "true": {
+        "text": "'So I gathered when I found a twenty-four-foot gentleman folded up on my lawn.' Her eyes twinkle very slightly. 'Nine man-eating giants, gobbling my subjects out of their beds. It simply will not do. We shall have breakfast, and then we shall have a plan.'",
+        "choices": [
+          { "text": "Yes, Your Majesty.", "next": "hello" }
+        ]
+      },
+      "after": {
+        "text": "'Quite safe, thanks to you both. Eight giants in the deepest pit my engineers could dig, on a strict diet of snozzcumbers — and the ninth troubling no one ever again. History will call it the Great Capture, and history will be entirely right.'",
+        "choices": [
+          { "text": "Thank you, ma'am.", "next": "hello" }
+        ]
+      },
+      "bye": {
+        "text": "'Do give my regards to your large friend. And Sophie — England is very much obliged to you.'",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "tibbs_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "Mr Tibbs inclines his head precisely one and one-quarter inches. 'Good morning, miss. Breakfast for your associate presented certain... logistical novelties. Four grandfather clocks, one ping-pong table, a garden fork for cutlery. The Palace adapts, miss. The Palace always adapts.'",
+        "choices": [
+          { "text": "It's the finest breakfast table I've ever seen.", "next": "proud" },
+          { "text": "Thank you, Mr Tibbs. Carry on.", "next": "bye" }
+        ]
+      },
+      "proud": {
+        "text": "For one-fifth of a second, something dangerously close to a smile threatens Mr Tibbs' composure. 'One does one's best, miss. Might I recommend the sausages? Your associate has already had seventy-two.'",
+        "choices": [
+          { "text": "Then I'd better hurry.", "next": "hello" }
+        ]
+      },
+      "bye": {
+        "text": "'Very good, miss.' Mr Tibbs glides away as if on castors.",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "general_talk",
+    "start": "hello",
+    "nodes": {
+      "hello": {
+        "text": "The Head of the Army salutes with a clank. 'Nine helicopters, four miles of best naval rope, and every man jack of them airsick over the Channel — but we got the brutes, miss! Eight giants trussed and ready for the pit. The big one, though...' He eyes the thrashing mountain on the lawn. 'The big one is being DIFFICULT.'",
+        "choices": [
+          {
+            "text": "Spring the trap! Attack the Fleshlumpeater!",
+            "conditions": [{ "kind": "questState", "questId": "great_capture", "state": "active" }],
+            "effects": [{ "kind": "startCombat", "npcId": "fleshlumpeater_cornered" }]
+          },
+          { "text": "How on earth did you catch them?", "next": "how" },
+          { "text": "Carry on, General.", "next": "bye" }
+        ]
+      },
+      "how": {
+        "text": "'Snoring, miss! The whole lot of them, flat out and snoring like a brass band falling downstairs. We lashed them up before they could so much as swallomp. All except that one — HE was only pretending to sleep. Cunning as a weasel and twice as ugly.'",
+        "choices": [
+          { "text": "Then we'll deal with him ourselves.", "next": "hello" }
+        ]
+      },
+      "bye": {
+        "text": "'Ma'am!' Another clanking salute, and he returns to shouting encouraging things at his soldiers.",
+        "choices": []
+      }
+    }
+  },
+  {
+    "id": "flesh_cornered_talk",
+    "start": "growl",
+    "nodes": {
+      "growl": {
+        "text": "The Fleshlumpeater strains against the ropes until they creak. 'YOU!' he gurgles, little eyes blazing. 'The grobsquiffling bean-girl! Fleshlumpeater is NOT going in any piddling pit! Fleshlumpeater is going to guzzle you up first, then the queeny-bean, then ALL the beans in this bean-house!'",
+        "choices": [
+          {
+            "text": "You've guzzled your last human bean. Have at you!",
+            "conditions": [{ "kind": "questState", "questId": "great_capture", "state": "active" }],
+            "effects": [{ "kind": "startCombat", "npcId": "fleshlumpeater_cornered" }]
+          },
+          { "text": "Back away very slowly.", "next": "sneer" }
+        ]
+      },
+      "sneer": {
+        "text": "'That's right, run along, little bean,' the giant sneers, quietly gnawing another strand of rope while he thinks you are not looking.",
+        "choices": []
+      }
+    }
+  }
+]

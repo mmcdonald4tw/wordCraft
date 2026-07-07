@@ -1,0 +1,161 @@
+[
+  {
+    "id": "witching_hour",
+    "name": "The Witching Hour",
+    "giverNpcId": "winnie",
+    "offerText": "It's the witching hour, Sophie — the special moment in the middle of the night when every dark thing comes out of hiding. Something enormous is moving in the village street. Sneak out and see what it is. I'd go myself, only I'm extremely busy being under this blanket.",
+    "descriptionActive": "Winnie heard something enormous outside. Find the spare key, unlock the dormitory door, and reach the village street at the witching hour.",
+    "turnInText": "You SAW it? And you still have both your arms and everything? Sophie, you are the bravest person I have ever hidden under a blanket from.",
+    "objectives": [
+      { "kind": "explore", "roomId": "village_street", "label": "Reach the village street at the witching hour" }
+    ],
+    "rewards": { "xp": 15, "gold": 3 }
+  },
+  {
+    "id": "snatched",
+    "name": "Snatched!",
+    "giverNpcId": "winnie",
+    "turnInNpcId": "bfg_village",
+    "offerText": "The enormous thing has gone down the lane south of the street — I saw its shadow slide right across our window! It had a TRUMPET, Sophie. Monsters don't carry trumpets... do they? Go and talk to it. If you're not back by breakfast I shall scream very supportively.",
+    "descriptionActive": "Something tall as a house is standing in the lane south of the village street. Winnie wants you to talk to it. This is either very brave or very silly, and probably both.",
+    "turnInText": "'So,' whispers the enormous stranger, 'now you is knowing what I is. And I is dreadfully afraid, little chiddler, that changes everything.'",
+    "prerequisites": { "questsCompleted": ["witching_hour"] },
+    "objectives": [
+      { "kind": "talk", "npcId": "bfg_village", "label": "Talk to the enormous stranger in the lane" }
+    ],
+    "rewards": { "xp": 25 }
+  },
+  {
+    "id": "snozzcumber_supper",
+    "name": "Snozzcumber Supper",
+    "giverNpcId": "bfg",
+    "offerText": "'You is needing your supper, little chiddler, and in Giant Country there is only one thing on the menu: the repulsant snozzcumber! Be a good girl and fetch three of them from my patch. I is warning you now — they is tasting like frogskins. You is getting used to it. Probably.'",
+    "descriptionActive": "Gather 3 snozzcumbers from the snozzcumber patch in the west of the BFG's cave and bring them to him for supper.",
+    "turnInText": "'Scrumptious! Well — not scrumptious, snozzcumbers is never scrumptious, but you is a champion fetcher! Here, wash the taste away with a bottle of frobscottle. Mind the whizzpoppers!'",
+    "prerequisites": { "questsCompleted": ["snatched"] },
+    "objectives": [
+      { "kind": "fetch", "itemId": "snozzcumber", "count": 3, "label": "Gather 3 snozzcumbers" }
+    ],
+    "rewards": { "xp": 40, "gold": 8, "items": ["frobscottle"] }
+  },
+  {
+    "id": "frobscottle",
+    "name": "Frobscottle and Whizzpoppers",
+    "giverNpcId": "bfg",
+    "offerText": "'Now for the GOOD part of Giant Country cooking! Fetch me a bottle of frobscottle from the crate by your little bed. The bubbles is going DOWN, you see, not up — and downward bubbles is meaning only one gloriumptious thing: WHIZZPOPPERS! Whizzpopping is a sign of happiness here. It is RUDE not to.'",
+    "descriptionActive": "Fetch a bottle of frobscottle from the crate in your sleeping nook and bring it to the BFG for a lesson in whizzpopping.",
+    "turnInText": "'Now drink, and let nature be taking its course... THERE! A whizzpopper worthy of a giant! Ho-ho! You is a natural, Sophie. I is teaching you to do it ON PURPOSE, at ENEMIES. It is knocking them flat with astonishment.'",
+    "prerequisites": { "questsCompleted": ["snozzcumber_supper"] },
+    "objectives": [
+      { "kind": "fetch", "itemId": "frobscottle", "count": 1, "label": "Fetch a bottle of frobscottle" }
+    ],
+    "rewards": { "xp": 60, "gold": 5, "abilities": ["whizzpopper"] }
+  },
+  {
+    "id": "crow_cull",
+    "name": "The Quarrelsome Crows",
+    "giverNpcId": "bfg",
+    "offerText": "'Them quarrelsome crows on the ridge is pinching my dream jars and dropping them SMASH on the rocks! Forty years of catching, gone crackety-crack. Be a brave chiddler and shoo four of them off good and proper. Shooing with a pointy stick is counting as shooing.'",
+    "descriptionActive": "The crows of Crow Ridge have been smashing the BFG's dream jars. Wallop 4 quarrelsome crows in the windswept wastes of Giant Country.",
+    "turnInText": "'Four crows shooed! You is a mighty crow-walloper, Sophie. Already my jars is sleeping safer. Here is a jingle of guineas for your trouble.'",
+    "prerequisites": { "questsCompleted": ["snozzcumber_supper"] },
+    "objectives": [
+      { "kind": "kill", "npcId": "quarrelsome_crow", "count": 4, "label": "Wallop 4 quarrelsome crows" }
+    ],
+    "rewards": { "xp": 50, "gold": 12 }
+  },
+  {
+    "id": "dream_catcher",
+    "name": "The Dream Catcher",
+    "giverNpcId": "bfg",
+    "offerText": "'Time you is learning the family trade! Take a net and a pocketful of jars through the Misty Edge into Dream Country. The winsome dreams is friendly little fellows — you is only having to catch them, gentle as gentle. Bring me five jarred winsome dreams and I is making you an official dream-catcher, first class.'",
+    "descriptionActive": "Journey north through Giant Country to the Misty Edge, enter Dream Country, and catch 5 winsome dreams in jars for the BFG.",
+    "turnInText": "'Five winsome dreams, caught soft as butterflies! Listen — this one is humming about a puppy what learns to ride a bicycle. Lovely grubbling work, Sophie. You is a dream-catcher now, official as anything.'",
+    "prerequisites": { "questsCompleted": ["frobscottle"], "minLevel": 4 },
+    "objectives": [
+      { "kind": "fetch", "itemId": "dream_jar", "count": 5, "label": "Catch 5 winsome dreams in jars" }
+    ],
+    "rewards": { "xp": 90, "gold": 15, "items": ["phizzwizard_jar"] }
+  },
+  {
+    "id": "golden_phizzwizard_hunt",
+    "name": "The Golden Phizzwizard",
+    "giverNpcId": "bfg",
+    "offerText": "'Once in a blue baboon, a GOLDEN phizzwizard is coming out to play on Glimmer Rise — the happiest, rarest dream in all the world. I is seeing one there this very week! Catch it for me, Sophie. Gentle-gentle, mind. A dream like that is worth more than all the jewels in a jumbly jungle.'",
+    "descriptionActive": "A golden phizzwizard has been seen playing above Glimmer Rise in Dream Country. Catch it and bring it to the BFG.",
+    "turnInText": "'Oh! OH! Look at it glow! In forty years of catching I is jarring only three of these.' He labels the jar with tremendous care, then presses it back into your hands. 'No — you is keeping it. A catcher's first golden phizzwizard is hers forever. That is the rule. I is just now inventing it.'",
+    "prerequisites": { "questsCompleted": ["dream_catcher"] },
+    "objectives": [
+      { "kind": "fetch", "itemId": "golden_phizzwizard", "count": 1, "label": "Catch the golden phizzwizard on Glimmer Rise" }
+    ],
+    "rewards": { "xp": 80, "gold": 25, "items": ["golden_phizzwizard"] }
+  },
+  {
+    "id": "trogglehumper",
+    "name": "Trouble with Trogglehumpers",
+    "giverNpcId": "bfg",
+    "offerText": "'Now the nasty side of the trade. In the grey hollows is breeding TROGGLEHUMPERS — bad dreams, horrible squelching nightmares. If one is ever reaching a sleeping chiddler... no, it is not bearing thinking about. Squish three of them, and jar me one whole for my locked shelf. Careful, Sophie. Trogglehumpers is fighting back.'",
+    "descriptionActive": "Squish 3 trogglehumpers in the grey hollows of Dream Country, and bring the BFG one intact trogglehumper jar for his locked shelf.",
+    "turnInText": "'Three squished and one jarred — and not a scratch on you! Almost not a scratch. You is ready for proper dream-mixing now. Here is my old mixing bowl. I is watching you swirl your first dream in it, proud as a peacock.'",
+    "prerequisites": { "questsCompleted": ["dream_catcher"], "minLevel": 5 },
+    "objectives": [
+      { "kind": "kill", "npcId": "trogglehumper", "count": 3, "label": "Squish 3 trogglehumpers" },
+      { "kind": "fetch", "itemId": "trogglehumper_jar", "count": 1, "label": "Jar one trogglehumper intact" }
+    ],
+    "rewards": { "xp": 120, "gold": 20, "items": ["dream_mixing_bowl"] }
+  },
+  {
+    "id": "giant_trouble",
+    "name": "Giant Trouble",
+    "giverNpcId": "bfg",
+    "offerText": "'Sophie, the Bloodbottler is come sniffing round my cave again. He is smelling human bean — he is smelling YOU. If he is finding you here...' The BFG wrings his enormous hands. 'He is sleeping off his supper in the Snoring Hollow this very minute. I is hating to ask it, little chiddler, but he is having to be walloped before he wakes the others.'",
+    "descriptionActive": "The Bloodbottler has caught Sophie's scent. Find him in the Snoring Hollow in the giants' territory and wallop him before he can tell the other giants.",
+    "turnInText": "'You is walloping the BLOODBOTTLER? Fifty feet of him, flat on his back in the hollow? Sophie, you is the bravest human bean what ever lived, and I is including soldiers, steeplejacks and dentists. Take this sabre — you is earning it ten times over.'",
+    "prerequisites": { "questsCompleted": ["trogglehumper"], "minLevel": 6 },
+    "objectives": [
+      { "kind": "kill", "npcId": "bloodbottler", "count": 1, "label": "Wallop the Bloodbottler in the Snoring Hollow" }
+    ],
+    "rewards": { "xp": 180, "gold": 30, "items": ["soldiers_sabre"] }
+  },
+  {
+    "id": "dream_for_queen",
+    "name": "A Dream for the Queen",
+    "giverNpcId": "bfg",
+    "turnInNpcId": "queen",
+    "offerText": "'Walloping giants one at a time is taking us nine hundred years, Sophie. We is needing HELP — the biggest help there is. So: we is mixing a special dream, you and me. A dream about nine horrid giants, and a brave little girl on a windowsill, and we is blowing it into the bedroom of the QUEEN OF ENGLAND herself. When she is waking, you is sitting right there — the living proof the dream is true!'",
+    "descriptionActive": "Carry the mixed dream to London and deliver it to the Queen of England. The BFG will run you there — talk to him when you are ready to go, and hold on tight.",
+    "turnInText": "The Queen looks from the golden jar to the girl on her windowsill and back again. 'So it was not merely a dream. Nine giants, eating my subjects out of their beds.' She folds her hands. 'Well. We shall see about THAT.'",
+    "prerequisites": { "questsCompleted": ["giant_trouble"], "minLevel": 8 },
+    "objectives": [
+      { "kind": "deliver", "itemId": "mixed_dream", "toNpcId": "queen", "label": "Deliver the mixed dream to the Queen of England" }
+    ],
+    "rewards": { "xp": 220, "gold": 40, "flags": ["london_unlocked"] }
+  },
+  {
+    "id": "royal_breakfast",
+    "name": "Breakfast at the Palace",
+    "giverNpcId": "queen",
+    "offerText": "'Before we save England, we shall do things properly: breakfast. Speak to Mr Tibbs about the arrangements — your friend's requirements are somewhat architectural. And take this letter to the Head of the Army in the garden. He is to prepare every helicopter and every yard of rope in the kingdom.'",
+    "descriptionActive": "Speak to Mr Tibbs about breakfast arrangements for a twenty-four-foot guest, and deliver the Queen's letter to the Head of the Army in the palace garden.",
+    "turnInText": "'Mr Tibbs reports your friend enjoyed seventy-two sausages and complimented the grandfather clocks. And the General has his orders. Now, my dear — to business. There remains the small matter of nine giants.'",
+    "prerequisites": { "questsCompleted": ["dream_for_queen"] },
+    "objectives": [
+      { "kind": "talk", "npcId": "mr_tibbs", "label": "Speak to Mr Tibbs about breakfast" },
+      { "kind": "deliver", "itemId": "queens_letter", "toNpcId": "head_of_army", "label": "Deliver the Queen's letter to the Head of the Army" }
+    ],
+    "rewards": { "xp": 150, "gold": 25, "items": ["guards_breastplate", "golden_phizzwizard"] }
+  },
+  {
+    "id": "great_capture",
+    "name": "The Great Capture",
+    "giverNpcId": "queen",
+    "offerText": "'The army has done splendidly: eight giants trussed, airlifted and bound for the deepest pit in England. But the ninth — the Fleshlumpeater — has chewed through half his ropes on my lawn, and my generals are entirely out of ideas. You have out-thought giants before, my dear. England asks one more service of you.'",
+    "descriptionActive": "The Fleshlumpeater is cornered in the palace garden, gnawing through his ropes. Finish what the Great Capture started — wallop him before he breaks loose. The Head of the Army awaits your signal.",
+    "turnInText": "'It is done, then. The last and worst of them.' The Queen rises. 'Sophie, England owes you a debt no medal can repay — but we have had a rather large one struck anyway. And for your friend: a golden trumpet, so the good dreams never stop coming.'",
+    "prerequisites": { "questsCompleted": ["royal_breakfast"], "minLevel": 9 },
+    "objectives": [
+      { "kind": "kill", "npcId": "fleshlumpeater_cornered", "count": 1, "label": "Defeat the cornered Fleshlumpeater" }
+    ],
+    "rewards": { "xp": 400, "gold": 100, "items": ["golden_trumpet"], "flags": ["giants_captured"] }
+  }
+]

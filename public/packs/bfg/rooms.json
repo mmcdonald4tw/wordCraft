@@ -1,0 +1,422 @@
+[
+  {
+    "id": "dormitory",
+    "zoneId": "village",
+    "title": "Orphanage Dormitory",
+    "description": "Ten narrow beds in two straight rows, nine of them full of gently snoring children. Moonlight streams through the tall window you are absolutely forbidden to open. Mrs Clonkers has locked the door, as she does every night, but you happen to know where the spare key is hidden.",
+    "safe": true,
+    "exits": {
+      "e": {
+        "to": "clonkers_corridor",
+        "door": { "id": "dorm_door", "description": "dormitory door", "closed": true, "locked": true, "keyItemId": "dormitory_key" }
+      }
+    },
+    "items": [{ "itemId": "dormitory_key" }],
+    "spawns": [{ "npcId": "winnie" }]
+  },
+  {
+    "id": "clonkers_corridor",
+    "zoneId": "village",
+    "title": "Mrs Clonkers' Corridor",
+    "description": "A long cold corridor smelling of boiled cabbage and carbolic soap. Mrs Clonkers' rules are nailed to the wall: NO TALKING, NO LAUGHING, NO GETTING UP AT NIGHT. Her office door is shut tight, and her snores rattle the pictures. Somebody has left a wool coat on the peg.",
+    "safe": true,
+    "exits": {
+      "w": {
+        "to": "dormitory",
+        "door": { "id": "dorm_door", "description": "dormitory door", "closed": true, "locked": true, "keyItemId": "dormitory_key" }
+      },
+      "s": { "to": "village_street" }
+    },
+    "items": [{ "itemId": "wool_coat" }]
+  },
+  {
+    "id": "village_street",
+    "zoneId": "village",
+    "title": "The Village Street",
+    "description": "The high street at the witching hour, silvery and still as a photograph. Every window is dark, every curtain drawn. The moonlight makes the cobbles look like rows of sleeping tortoises. Something about the deep, breathless quiet makes the hairs on your arms stand up.",
+    "exits": {
+      "n": { "to": "clonkers_corridor" },
+      "e": { "to": "dark_alley" },
+      "w": { "to": "village_green" },
+      "s": { "to": "village_lane" }
+    }
+  },
+  {
+    "id": "village_green",
+    "zoneId": "village",
+    "title": "The Village Green",
+    "description": "A moon-washed patch of grass with a duck pond gone black and glassy. The swings in the corner creak very slowly, though there is no wind at all. A scruffy shape prowls between the benches, growling at shadows.",
+    "exits": { "e": { "to": "village_street" } },
+    "items": [{ "itemId": "shiny_pebble" }],
+    "spawns": [{ "npcId": "stray_hound", "count": 1, "respawnSeconds": 60 }]
+  },
+  {
+    "id": "dark_alley",
+    "zoneId": "village",
+    "title": "The Dark Alley",
+    "description": "A skinny alley between the baker's and the butcher's, crammed with dustbins and darkness. Things rustle and squeak behind the bins in a distinctly unfriendly way. Somebody has left a sharpened stick leaning against the wall, which seems like excellent luck.",
+    "exits": {
+      "w": { "to": "village_street" },
+      "s": { "to": "scrap_yard" }
+    },
+    "items": [{ "itemId": "sharpened_stick" }],
+    "spawns": [{ "npcId": "gutter_rat", "count": 2, "respawnSeconds": 40 }]
+  },
+  {
+    "id": "scrap_yard",
+    "zoneId": "village",
+    "title": "The Scrap Yard",
+    "description": "A jumbly yard of bedsteads, bathtubs and bicycle skeletons behind a sagging fence. The stray hounds of the village hold their midnight parliament here, and they do not care for visitors. A brass poker pokes out of a rubbish heap.",
+    "exits": {
+      "n": { "to": "dark_alley" },
+      "w": { "to": "village_lane" }
+    },
+    "items": [{ "itemId": "brass_poker" }],
+    "spawns": [{ "npcId": "stray_hound", "count": 2, "respawnSeconds": 50 }]
+  },
+  {
+    "id": "village_lane",
+    "zoneId": "village",
+    "title": "The Lane of the Enormous Shadow",
+    "description": "A narrow lane where the moonlight suddenly stops, blocked out by something tall as a house. Something with a long swishing cloak, a battered suitcase, and a trumpet-shaped thing in one hand. It is peering into the upstairs windows... and now it is peering at YOU.",
+    "safe": true,
+    "exits": {
+      "n": { "to": "village_street" },
+      "e": { "to": "scrap_yard" }
+    },
+    "spawns": [{ "npcId": "bfg_village" }]
+  },
+  {
+    "id": "cave_main",
+    "zoneId": "cave",
+    "title": "The BFG's Cave",
+    "description": "A vast and cosy cavern lit by the glow of ten thousand dream jars. There is a table the size of a tennis court, a chair like a small cliff, and in the middle of it all the Big Friendly Giant himself, ears flapping gently as he listens to the world. It is, without question, the safest place in all of Giant Country.",
+    "safe": true,
+    "exits": {
+      "n": { "to": "cave_mouth" },
+      "e": { "to": "dream_shelves" },
+      "w": { "to": "snozzcumber_patch" },
+      "s": { "to": "sleeping_nook" }
+    },
+    "spawns": [{ "npcId": "bfg" }]
+  },
+  {
+    "id": "cave_mouth",
+    "zoneId": "cave",
+    "title": "The Cave Mouth",
+    "description": "The great round entrance stone has been rolled aside, letting in a slice of grey Giant Country sky. From here the wastes stretch away north, blue and bony and blustery. The BFG's colossal sandal-prints lead off into the distance.",
+    "safe": true,
+    "exits": {
+      "s": { "to": "cave_main" },
+      "n": { "to": "gc_scrubland" }
+    }
+  },
+  {
+    "id": "dream_shelves",
+    "zoneId": "cave",
+    "title": "The Dream-Jar Shelves",
+    "description": "Shelves upon shelves upon shelves, climbing into the dark, every one crowded with glass jars. Inside each jar something small and glowing wriggles and turns: golden phizzwizards, silvery winksquifflers, and one or two jars pushed to the very back that thump and snarl. Each jar has a label in enormous wobbly handwriting.",
+    "safe": true,
+    "exits": { "w": { "to": "cave_main" } },
+    "items": [{ "itemId": "phizzwizard_jar" }]
+  },
+  {
+    "id": "snozzcumber_patch",
+    "zoneId": "cave",
+    "title": "The Snozzcumber Patch",
+    "description": "A damp corner of the cave where the BFG grows his snozzcumbers: knobbly, striped vegetables as long as rowing boats, with warts. They smell of frogskins and old mattresses. There are always more of them. There are ALWAYS more of them.",
+    "safe": true,
+    "exits": { "e": { "to": "cave_main" } },
+    "items": [{ "itemId": "snozzcumber", "respawns": true }]
+  },
+  {
+    "id": "sleeping_nook",
+    "zoneId": "cave",
+    "title": "Sophie's Sleeping Nook",
+    "description": "A high stone shelf that the BFG has made up into a bed for you, with the softest blanket in Giant Country and a doll's-house lamp. A crate of frobscottle fizzes quietly beside the bed, the bubbles all going the wrong way. If you are ever walloped flat, this is where you will wake up.",
+    "safe": true,
+    "exits": { "n": { "to": "cave_main" } },
+    "items": [{ "itemId": "frobscottle", "respawns": true }]
+  },
+  {
+    "id": "gc_scrubland",
+    "zoneId": "giantcountry",
+    "title": "The Blue Scrubland",
+    "description": "Scrubby blue-grey plains roll away from the cave mouth, dotted with wind-bent trees no taller than your knee — giant's knee, that is. The wind never stops talking to itself out here. Far to the north, the horizon bristles with unfriendly-looking rocks.",
+    "exits": {
+      "s": { "to": "cave_mouth" },
+      "n": { "to": "gc_wastes" }
+    }
+  },
+  {
+    "id": "gc_wastes",
+    "zoneId": "giantcountry",
+    "title": "The Windswept Wastes",
+    "description": "A wide, whistling emptiness of cracked blue earth. Quarrelsome crows the size of umbrellas tumble about in the gale, squabbling over things you would rather not look at too closely. Bones — very large bones — lie half-buried everywhere.",
+    "exits": {
+      "s": { "to": "gc_scrubland" },
+      "n": { "to": "gc_boulder_field" },
+      "e": { "to": "gc_bone_gully" },
+      "w": { "to": "gc_crow_ridge" }
+    },
+    "spawns": [
+      { "npcId": "quarrelsome_crow", "count": 2, "respawnSeconds": 60 },
+      { "npcId": "bone_scavenger", "count": 1, "respawnSeconds": 75 }
+    ]
+  },
+  {
+    "id": "gc_crow_ridge",
+    "zoneId": "giantcountry",
+    "title": "Crow Ridge",
+    "description": "A long spine of rock where the quarrelsome crows roost in their hundreds, filling the air with flapping and insults. The ridge is white with droppings and glittery with stolen bits and bobs. The crows watch you with small, greedy eyes.",
+    "exits": { "e": { "to": "gc_wastes" } },
+    "items": [{ "itemId": "crow_feather", "respawns": true }],
+    "spawns": [{ "npcId": "quarrelsome_crow", "count": 3, "respawnSeconds": 45 }]
+  },
+  {
+    "id": "gc_bone_gully",
+    "zoneId": "giantcountry",
+    "title": "The Bone Gully",
+    "description": "A deep dry gulch floored with enormous gnawed bones, like the plughole of Giant Country. Hunched, snuffling bone-scavengers pick through the heaps, crunching and slobbering. You try very hard not to wonder where all the bones came from.",
+    "exits": { "w": { "to": "gc_wastes" } },
+    "spawns": [{ "npcId": "bone_scavenger", "count": 2, "respawnSeconds": 60 }]
+  },
+  {
+    "id": "gc_boulder_field",
+    "zoneId": "giantcountry",
+    "title": "The Boulder Field",
+    "description": "Great blue boulders lie scattered across the plain like a spilled bag of gobstoppers. Some of the boulders have eyes. Some of the boulders have TEETH. The grumpy boulder-beasts do not like being walked on, sat on, or looked at.",
+    "exits": {
+      "s": { "to": "gc_wastes" },
+      "w": { "to": "gc_misty_edge" },
+      "e": { "to": "gc_stomping_ground" }
+    },
+    "spawns": [{ "npcId": "boulder_beast", "count": 2, "respawnSeconds": 90 }]
+  },
+  {
+    "id": "gc_misty_edge",
+    "zoneId": "giantcountry",
+    "title": "The Misty Edge",
+    "description": "Here the hard blue ground goes soft and pale, and a wall of silver mist rises straight up like a curtain across the north. Sounds go woolly. The air tastes faintly of warm milk and lullabies. Beyond the curtain lies Dream Country.",
+    "exits": {
+      "e": { "to": "gc_boulder_field" },
+      "n": { "to": "dc_veil" }
+    }
+  },
+  {
+    "id": "gc_stomping_ground",
+    "zoneId": "giantcountry",
+    "title": "The Stomping Ground",
+    "description": "The earth here is pounded flat and hard as biscuit by centuries of gigantic feet. Each footprint is a pond. From the north comes a rumbling, grumbling, snorting sound, like fifty thunderstorms having an argument. That would be the giants.",
+    "exits": {
+      "w": { "to": "gc_boulder_field" },
+      "n": { "to": "gt_borderlands" }
+    }
+  },
+  {
+    "id": "dc_veil",
+    "zoneId": "dreamcountry",
+    "title": "The Silver Veil",
+    "description": "You step through the curtain of mist and the world goes soft and shimmery, like being inside a pearl. The ground is springy and pale, and there is no sun, only a gentle glow coming from everywhere at once. Little lights drift by in the fog, humming.",
+    "exits": {
+      "s": { "to": "gc_misty_edge" },
+      "n": { "to": "dc_drift_meadow" }
+    }
+  },
+  {
+    "id": "dc_drift_meadow",
+    "zoneId": "dreamcountry",
+    "title": "The Drift Meadow",
+    "description": "A wide meadow of silver grass where dreams graze like glowing rabbits. The winsome ones bumble about trailing giggles and snatches of song. Catching one is not cruel, the BFG says — a dream in a jar is a dream saved for a sleeper who needs it.",
+    "exits": {
+      "s": { "to": "dc_veil" },
+      "n": { "to": "dc_glimmer_rise" },
+      "w": { "to": "dc_shimmer_pools" },
+      "e": { "to": "dc_hollow" }
+    },
+    "spawns": [{ "npcId": "winsome_dream", "count": 2, "respawnSeconds": 30 }]
+  },
+  {
+    "id": "dc_shimmer_pools",
+    "zoneId": "dreamcountry",
+    "title": "The Shimmer Pools",
+    "description": "Shallow pools of liquid light where young dreams come to drink, dipping like moths and scattering sparkles. Everything reflects everything else until you cannot tell up from down. It is quite the loveliest place you have ever nearly fallen over in.",
+    "exits": { "e": { "to": "dc_drift_meadow" } },
+    "spawns": [{ "npcId": "winsome_dream", "count": 2, "respawnSeconds": 30 }]
+  },
+  {
+    "id": "dc_hollow",
+    "zoneId": "dreamcountry",
+    "title": "The Grey Hollow",
+    "description": "The mist curdles grey and cold in this sunken hollow, and the humming turns to a low buzzing snarl. Trogglehumpers breed here: fat, storm-coloured nightmares that batter about looking for a sleeper to torment. The BFG squishes them on sight, and so should you.",
+    "exits": {
+      "w": { "to": "dc_drift_meadow" },
+      "n": { "to": "dc_dark_thicket" }
+    },
+    "spawns": [{ "npcId": "trogglehumper", "count": 2, "respawnSeconds": 60 }]
+  },
+  {
+    "id": "dc_dark_thicket",
+    "zoneId": "dreamcountry",
+    "title": "The Dark Thicket",
+    "description": "A tangle of shadow-brambles where the very worst nightmares hang like wasps' nests, buzzing with bad ideas. The mist here whispers things you are glad you cannot quite hear. Even the silver grass refuses to grow.",
+    "exits": { "s": { "to": "dc_hollow" } },
+    "spawns": [{ "npcId": "trogglehumper", "count": 2, "respawnSeconds": 60 }]
+  },
+  {
+    "id": "dc_glimmer_rise",
+    "zoneId": "dreamcountry",
+    "title": "Glimmer Rise",
+    "description": "A gentle hill above the mist where the rarest dreams come out to play. Once in a blue baboon, the BFG says, a golden phizzwizard flutters up here — the happiest dream there is, worth more than all the jewels in a jumbly jungle.",
+    "exits": { "s": { "to": "dc_drift_meadow" } },
+    "spawns": [
+      { "npcId": "winsome_dream", "count": 1, "respawnSeconds": 40 },
+      { "npcId": "golden_wisp", "count": 1, "respawnSeconds": 300 }
+    ]
+  },
+  {
+    "id": "gt_borderlands",
+    "zoneId": "giantterritory",
+    "title": "The Borderlands",
+    "description": "The last friendly ground before the giants' territory proper. The snoring from over the hill is so loud that pebbles jump about on the ground like popcorn. A sign scratched into a rock reads, in the BFG's wobbly hand: 'KEEP OUT. GIANTS IS GUZZLING HERE.'",
+    "exits": {
+      "s": { "to": "gc_stomping_ground" },
+      "n": { "to": "gt_snoring_hollow" }
+    }
+  },
+  {
+    "id": "gt_snoring_hollow",
+    "zoneId": "giantterritory",
+    "title": "The Snoring Hollow",
+    "description": "A vast dip in the land where two fifty-foot giants sprawl and doze between hunting trips, their snores flattening the grass in waves. Half-chewed boulders and an upside-down fishing boat lie about the place. Tread very, very softly.",
+    "exits": {
+      "s": { "to": "gt_borderlands" },
+      "n": { "to": "gt_stomping_plain" },
+      "w": { "to": "gt_bone_heaps" },
+      "e": { "to": "gt_gobble_ground" }
+    },
+    "spawns": [
+      { "npcId": "bloodbottler", "respawnSeconds": 600 },
+      { "npcId": "bonecruncher", "respawnSeconds": 600 }
+    ]
+  },
+  {
+    "id": "gt_bone_heaps",
+    "zoneId": "giantterritory",
+    "title": "The Bone Heaps",
+    "description": "Mountains of leftovers from a thousand midnight guzzles, picked white and stacked like horrid haystacks. The Gizzardgulper and the Maidmasher squabble here over the choicest heaps, bellowing rude names at each other in giant language.",
+    "exits": { "e": { "to": "gt_snoring_hollow" } },
+    "items": [{ "itemId": "giants_tooth" }],
+    "spawns": [
+      { "npcId": "gizzardgulper", "respawnSeconds": 600 },
+      { "npcId": "maidmasher", "respawnSeconds": 600 }
+    ]
+  },
+  {
+    "id": "gt_gobble_ground",
+    "zoneId": "giantterritory",
+    "title": "The Gobble Ground",
+    "description": "A trampled feasting-field strewn with wagon wheels, church bells and other souvenirs the giants have brought home from their travels. The Childchewer and the Meatdripper lumber about here, sniffing the wind and muttering about supper.",
+    "exits": { "w": { "to": "gt_snoring_hollow" } },
+    "spawns": [
+      { "npcId": "childchewer", "respawnSeconds": 600 },
+      { "npcId": "meatdripper", "respawnSeconds": 600 }
+    ]
+  },
+  {
+    "id": "gt_stomping_plain",
+    "zoneId": "giantterritory",
+    "title": "The Stomping Plain",
+    "description": "An open plain where the ground shakes like a drum-skin under giant feet. The Manhugger patrols here with long horrid strides, arms out wide for hugging — and the Manhugger's hugs are not the friendly kind.",
+    "exits": {
+      "s": { "to": "gt_snoring_hollow" },
+      "e": { "to": "gt_guzzle_pit" },
+      "n": { "to": "gt_far_pass" }
+    },
+    "spawns": [{ "npcId": "manhugger", "respawnSeconds": 600 }]
+  },
+  {
+    "id": "gt_guzzle_pit",
+    "zoneId": "giantterritory",
+    "title": "The Guzzle Pit",
+    "description": "A greasy crater where the Butcher Boy keeps his larder: barn doors for chopping boards and a lamppost for a skewer. He is the tidiest of the nine giants, which is not saying very much at all.",
+    "exits": { "w": { "to": "gt_stomping_plain" } },
+    "spawns": [{ "npcId": "butcher_boy", "respawnSeconds": 600 }]
+  },
+  {
+    "id": "gt_far_pass",
+    "zoneId": "giantterritory",
+    "title": "The Far Pass",
+    "description": "A narrow pass between two black crags at the very edge of the giants' territory, and squatting in the middle of it, big as a church tower, is the Fleshlumpeater himself — the biggest, horridest and hungriest of all nine giants. Nothing gets past him. Nothing ever has.",
+    "exits": { "s": { "to": "gt_stomping_plain" } },
+    "spawns": [{ "npcId": "fleshlumpeater" }]
+  },
+  {
+    "id": "hyde_park",
+    "zoneId": "london",
+    "title": "Hyde Park at Dawn",
+    "description": "Dew-silver grass, sleeping ducks, and the great grey city just beginning to yawn awake all around. The BFG can fold himself behind the plane trees here almost invisibly, which is a remarkable trick for someone twenty-four feet tall.",
+    "safe": true,
+    "exits": { "e": { "to": "the_mall" } },
+    "spawns": [{ "npcId": "bfg" }]
+  },
+  {
+    "id": "the_mall",
+    "zoneId": "london",
+    "title": "The Mall",
+    "description": "A grand pink avenue running arrow-straight toward the Palace, lined with flags that flap sleepily in the dawn breeze. A milk cart clops past; the milkman looks straight at the BFG, decides he is a statue, and clops on.",
+    "safe": true,
+    "exits": {
+      "w": { "to": "hyde_park" },
+      "e": { "to": "palace_gates" }
+    }
+  },
+  {
+    "id": "palace_gates",
+    "zoneId": "london",
+    "title": "The Palace Gates",
+    "description": "Towering gates of black iron and gold, shut fast, with the Palace rising splendid and sleepy beyond. The sentries stand so still you wonder if they wind up with a key. Nobody gets in without proper papers — QUITE proper papers.",
+    "safe": true,
+    "exits": {
+      "w": { "to": "the_mall" },
+      "n": {
+        "to": "palace_corridor",
+        "door": { "id": "palace_gate", "description": "palace gate", "closed": true, "locked": true, "keyItemId": "palace_pass" }
+      }
+    }
+  },
+  {
+    "id": "palace_corridor",
+    "zoneId": "london",
+    "title": "The Palace Corridor",
+    "description": "A corridor longer than the village high street, hung with portraits of stern kings and carpeted in red so deep your feet disappear. Footmen glide past balancing silver trays, pretending very hard that nothing unusual is happening today.",
+    "safe": true,
+    "exits": {
+      "s": {
+        "to": "palace_gates",
+        "door": { "id": "palace_gate", "description": "palace gate", "closed": true, "locked": true, "keyItemId": "palace_pass" }
+      },
+      "n": { "to": "breakfast_room" }
+    }
+  },
+  {
+    "id": "breakfast_room",
+    "zoneId": "london",
+    "title": "The Queen's Breakfast Room",
+    "description": "The grandest room you have ever stood in, all gilt and mirrors and morning light. A table has been laid with a ping-pong table balanced on four grandfather clocks — breakfast arrangements for a guest of unusual size. The Queen of England sips her tea and takes it all remarkably well.",
+    "safe": true,
+    "exits": {
+      "s": { "to": "palace_corridor" },
+      "w": { "to": "palace_garden" }
+    },
+    "spawns": [{ "npcId": "queen" }, { "npcId": "mr_tibbs" }]
+  },
+  {
+    "id": "palace_garden",
+    "zoneId": "london",
+    "title": "The Palace Garden",
+    "description": "A vast walled garden of roses and perfect lawns — presently rather spoiled by the enormous furious giant tangled in cargo nets and marquee ropes in the middle of it. Soldiers ring the lawn at a respectful sprint-away distance. The Head of the Army awaits your word.",
+    "exits": { "e": { "to": "breakfast_room" } },
+    "spawns": [{ "npcId": "head_of_army" }, { "npcId": "fleshlumpeater_cornered" }]
+  }
+]
