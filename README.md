@@ -74,6 +74,12 @@ and saves never mix.
 
 ## Writing a theme pack
 
+**The detailed guide is [`docs/THEME_PACK_GUIDE.md`](docs/THEME_PACK_GUIDE.md)** —
+field-by-field semantics, the engine mechanics packs must design around,
+balance formulas, soft-lock avoidance, and a ready-made prompt for
+LLM-assisted authoring. (Agentic developers should start with
+[`CLAUDE.md`](CLAUDE.md).) The short version:
+
 A pack is a directory under `public/packs/<id>/` with 8 files:
 `manifest.json`, `zones.json`, `rooms.json`, `items.json`, `npcs.json`,
 `dialogue.json`, `quests.json`, `abilities.json`. The authoritative shapes are
